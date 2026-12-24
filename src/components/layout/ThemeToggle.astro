@@ -1,0 +1,104 @@
+---
+import Icon from '@/components/ui/Icon.astro';
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+import { themeChoices } from '@/lib/theme';
+
+interface Props {
+  locale: Locale;
+  variant: 'picker' | 'segmented';
+}
+
+const { locale, variant } = Astro.props;
+const t = getDictionary(locale);
+
+const options = {
+  auto: { icon: 'auto', label: t.header.themeAuto },
+  light: { icon: 'sun', label: t.header.themeLight },
+  dark: { icon: 'moon', label: t.header.themeDark },
+} as const;
+
+const describe = (label: string) => t.header.themeCurrent.replace('{choice}', label.toLocaleLowerCase(locale));
+---
+
+{
+  variant === 'picker' ? (
+    <details class="relative hidden js:block" data-picker data-theme-picker>
+      <summary aria-label={describe(options.auto.label)} class="picker-button">
+        {themeChoices.map((choice) => (
+          <span data-theme-icon={choice} hidden={choice !== 'auto'}>
+            <Icon name={options[choice].icon} />
+          </span>
+        ))}
+        <Icon name="chevron" class="size-[16px]" />
+      </summary>
+      <ul class="picker-list">
+        {themeChoices.map((choice) => (
+          <li>
+            <button
+              type="button"
+              data-theme-choice={choice}
+              data-description={describe(options[choice].label)}
+              aria-pressed="false"
+              class="picker-option w-full cursor-pointer gap-[10px] text-left"
+            >
+              <Icon name={options[choice].icon} />
+              {options[choice].label}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </details>
+  ) : (
+    <div class="hidden js:block" role="group" aria-labelledby="menu-theme" data-theme-segments>
+      <p id="menu-theme" class="mb-[4px] text-[0.9375rem] text-soft">
+        {t.header.theme}
+      </p>
+      <div class="inline-flex max-w-full flex-wrap rounded-control border-[1.5px] border-line-strong p-[3px]">
+        {themeChoices.map((choice) => (
+          <button
+            type="button"
+            data-theme-choice={choice}
+            aria-pressed="false"
+            class="min-h-[44px] cursor-pointer rounded-[9px] px-[11px] text-[0.9375rem] font-semibold aria-pressed:bg-button aria-pressed:text-inverse"
+          >
+            {options[choice].label}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+<script>
+  import { applyThemeChoice, readThemeChoice, type ThemeChoice } from '@/lib/theme';
+
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-theme-choice]')];
+
+  const show = (choice: ThemeChoice) => {
+    buttons.forEach((button) => {
+      const pressed = button.dataset.themeChoice === choice;
+      button.setAttribute('aria-pressed', String(pressed));
+      if (pressed && button.dataset.description) {
+        button.closest('details')?.querySelector('summary')?.setAttribute('aria-label', button.dataset.description);
+      }
+    });
+    document.querySelectorAll<HTMLElement>('[data-theme-icon]').forEach((icon) => {
+      icon.hidden = icon.dataset.themeIcon !== choice;
+    });
+  };
+
+  show(readThemeChoice());
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const choice = button.dataset.themeChoice as ThemeChoice;
+      applyThemeChoice(choice);
+      show(choice);
+      const picker = button.closest('details');
+      if (!picker) return;
+      picker.open = false;
+      picker.querySelector('summary')?.focus();
+    });
+  });
+</script>

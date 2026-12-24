@@ -1,0 +1,65 @@
+---
+import AppLink from '@/components/ui/AppLink.astro';
+import { site } from '@/config/site';
+import type { Locale } from '@/i18n/config';
+import { getDictionary, localizedPath, privacyPolicyUrl, type Page } from '@/i18n/utils';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+interface Props {
+  locale: Locale;
+  page: Page;
+}
+
+const { locale, page } = Astro.props;
+const t = getDictionary(locale);
+
+const links = [
+  { label: t.nav.howToPlay, href: localizedPath(locale, 'how-to-play') },
+  { label: t.nav.faq, href: localizedPath(locale, 'faq') },
+  { label: t.nav.support, href: localizedPath(locale, 'support') },
+];
+const linkClass = 'inline-flex min-h-[44px] items-center underline-offset-4 hover:underline';
+---
+
+<footer class="border-t border-line bg-paper text-[0.9375rem]">
+  <div class="container-page grid grid-cols-[minmax(0,1fr)] gap-[32px] py-[32px] md:grid-cols-[repeat(3,minmax(0,1fr))]">
+    <div class="flex flex-col items-start gap-[8px]">
+      <AppLink locale={locale} />
+      <p class="text-soft">
+        {t.footer.contact}{' '}
+        <a href={`mailto:${site.supportEmail}`} class="inline-flex min-h-[44px] items-center text-link underline underline-offset-4 [overflow-wrap:anywhere]">
+          {site.supportEmail}
+        </a>
+      </p>
+    </div>
+
+    <nav aria-label={t.a11y.footerNav}>
+      <ul>
+        {
+          links.map((link) => (
+            <li>
+              <a href={link.href} class={linkClass}>
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a href={privacyPolicyUrl(locale)} target="_blank" rel="noopener" class={linkClass} data-privacy-link>
+            {t.nav.privacy}
+            <span class="sr-only">({t.a11y.opensInNewTab})</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div role="group" aria-labelledby="footer-language">
+      <p id="footer-language" class="text-soft">{t.header.language}</p>
+      <LanguageSwitcher locale={locale} page={page} variant="list" />
+    </div>
+  </div>
+
+  <div class="border-t border-line">
+    <p class="container-page py-[16px] text-[0.875rem] text-soft">{t.footer.trademark}</p>
+  </div>
+</footer>

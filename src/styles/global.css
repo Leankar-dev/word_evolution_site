@@ -1,1 +1,189 @@
 @import 'tailwindcss';
+
+@custom-variant js (&:where(.js, .js *));
+
+@theme inline {
+  --color-bg: var(--tok-bg);
+  --color-paper: var(--tok-paper);
+  --color-ink: var(--tok-ink);
+  --color-soft: var(--tok-soft);
+  --color-link: var(--tok-link);
+  --color-button: var(--tok-button);
+  --color-button-hover: var(--tok-button-hover);
+  --color-band: var(--tok-band);
+  --color-line: var(--tok-line);
+  --color-line-strong: var(--tok-line-strong);
+  --color-focus: var(--tok-focus);
+  --color-band-focus: var(--tok-band-focus);
+  --color-letter: var(--tok-letter);
+  --color-live: var(--tok-live);
+  --color-live-ring: var(--tok-live-ring);
+  --color-found: var(--tok-found);
+  --color-ring: var(--tok-ring);
+  --color-on: var(--tok-on);
+  --color-hint: var(--tok-hint);
+  --color-easy: var(--tok-easy);
+  --color-medium: var(--tok-medium);
+  --color-hard: var(--tok-hard);
+  --color-tile: var(--tok-tile);
+  --color-inverse: var(--tok-inverse);
+  --color-on-tile: var(--tok-on-tile);
+  --font-heading: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --radius-control: 12px;
+  --radius-card: 16px;
+  --radius-panel: 20px;
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: calc(1160px + 32px);
+  padding-inline: 16px;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.05;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  h1 {
+    font-size: clamp(2.125rem, 7.4vw, 4rem);
+    letter-spacing: -0.025em;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 4.6vw, 2.5rem);
+    letter-spacing: -0.02em;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      transition-duration: 0s !important;
+      animation-duration: 0s !important;
+    }
+  }
+}
+
+@layer components {
+  .button {
+    display: inline-flex;
+    min-height: 44px;
+    max-width: 100%;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 16px;
+    border: 1.5px solid transparent;
+    border-radius: var(--radius-control);
+    font-weight: 600;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .button-primary {
+    background: var(--color-button);
+    color: var(--color-inverse);
+  }
+
+  .button-primary:hover {
+    background: var(--color-button-hover);
+  }
+
+  .button-quiet {
+    border-color: var(--color-line-strong);
+  }
+
+  .button-quiet:hover {
+    background: var(--color-tile);
+    color: var(--color-on-tile);
+  }
+
+  .button:disabled {
+    cursor: default;
+    border-style: dashed;
+    border-color: var(--color-line-strong);
+    background: none;
+    color: var(--color-soft);
+  }
+
+  .picker-button {
+    display: flex;
+    width: fit-content;
+    height: 44px;
+    cursor: pointer;
+    list-style: none;
+    align-items: center;
+    gap: 4px;
+    padding-inline: 10px;
+    border: 1.5px solid var(--color-line-strong);
+    border-radius: var(--radius-control);
+    font-weight: 600;
+  }
+
+  .picker-button::-webkit-details-marker {
+    display: none;
+  }
+
+  .picker-list {
+    position: absolute;
+    right: 0;
+    z-index: 30;
+    margin-top: 8px;
+    min-width: 12rem;
+    padding: 4px;
+    border: 1.5px solid var(--color-line-strong);
+    border-radius: var(--radius-control);
+    background: var(--color-paper);
+  }
+
+  .picker-option {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    padding-inline: 12px;
+    border-radius: 8px;
+  }
+
+  .picker-option:hover {
+    background: var(--color-tile);
+    color: var(--color-on-tile);
+  }
+
+  .picker-option:is([aria-current='page'], [aria-pressed='true']) {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}

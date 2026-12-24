@@ -4,6 +4,7 @@ export const site = {
   name: 'Word Evolution',
   developer: 'Leankar.dev',
   developerUrl: 'https://leankar.dev',
+  supportEmail: 'leankar.dev@gmail.com',
   playStoreUrl: 'https://play.google.com/store/apps/details?id=leankar.dev.word_evolution',
   privacyUrl: 'https://leankar-dev.github.io/word_evolution_privacy_policy/',
 } as const;

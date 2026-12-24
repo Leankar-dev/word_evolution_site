@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import appSymbol from '@/assets/brand/app-symbol.webp';
+import { site } from '@/config/site';
+import type { Locale } from '@/i18n/config';
+import { getDictionary, localizedPath } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  compact?: boolean;
+}
+
+const { locale, compact = false } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<a
+  href={localizedPath(locale, 'home')}
+  class="flex min-h-[44px] min-w-[44px] items-center gap-[8px] rounded-[8px] font-heading font-bold"
+  aria-label={t.a11y.appHome}
+  data-app-link
+>
+  <Image src={appSymbol} alt="" width={132} height={132} loading={compact ? 'eager' : 'lazy'} class="size-[44px] shrink-0 rounded-[8px]" />
+  <span class:list={[{ 'hidden whitespace-nowrap min-[30rem]:inline': compact }]}>{site.name}</span>
+</a>

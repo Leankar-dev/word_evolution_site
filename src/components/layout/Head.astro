@@ -1,0 +1,24 @@
+---
+import '@fontsource/atkinson-hyperlegible-next/latin-700.css';
+import headingFont from '@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff2?url';
+import '@/styles/global.css';
+import { themeInitScript } from '@/lib/theme';
+import { themeCss, themes } from '@/styles/tokens';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="theme-color" content={themes.light.paper} media="(prefers-color-scheme: light)" data-scheme="light" />
+<meta name="theme-color" content={themes.dark.paper} media="(prefers-color-scheme: dark)" data-scheme="dark" />
+<style is:inline set:html={themeCss()}></style>
+<script is:inline set:html={themeInitScript}></script>
+<link rel="preload" as="font" type="font/woff2" href={headingFont} crossorigin />

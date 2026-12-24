@@ -9,8 +9,13 @@ const { locale } = Astro.props as { locale: Locale };
 const t = getDictionary(locale);
 ---
 
-<BaseLayout locale={locale} title={t.meta.home.title} description={t.meta.home.description}>
-  <h1>{t.hero.title}</h1>
-  <p>{t.hero.lead}</p>
-  <a href={playStoreUrl(locale, 'hero')}>{t.hero.download}</a>
+<BaseLayout locale={locale} page="home" title={t.meta.home.title} description={t.meta.home.description}>
+  <div class="container-page grid justify-items-start gap-[20px] py-[48px]">
+    <h1>{t.hero.title}</h1>
+    <p>{t.hero.lead}</p>
+    <a href={playStoreUrl(locale, 'hero')} target="_blank" rel="noopener" class="button button-primary">
+      {t.hero.download}
+      <span class="sr-only">({t.a11y.opensInNewTab})</span>
+    </a>
+  </div>
 </BaseLayout>
