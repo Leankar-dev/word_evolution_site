@@ -9,6 +9,8 @@
 | `categories/*.webp` | ícones das categorias do app, `assets/icons/` | reduzidos para 144×144 e convertidos para WebP |
 | `../../public/video/word-evolution.mp4` | vídeo de apresentação do app (`video_final.mp4`), com trilha original | legenda de 0:04 trocada por "Um tabuleiro novo a cada partida", cena gerada de novo com os scripts do projeto; 1280×720; áudio do arquivo do site principal, sem alteração |
 | `../../public/video/word-evolution-poster.jpg` | site principal | nenhum |
+| `../../public/favicon.ico`, `../../public/icons/*.png` | `brand/app-symbol.webp`, por `npm run icons` | favicon recortado na letra "W"; o de 512 px é ampliado de 348 px |
+| `../../public/og/*.jpg` | gerados por `npm run og`, com os textos e o tabuleiro do site | nenhum |
 | fonte Atkinson Hyperlegible Next | pacote `@fontsource/atkinson-hyperlegible-next`, licença SIL OFL 1.1 | só o peso 700, subconjunto latino |
 
 ## Palavras da demonstração

@@ -3,11 +3,17 @@ import type { Locale } from '@/i18n/config';
 export const site = {
   name: 'Word Evolution',
   developer: 'Leankar.dev',
+  minimumAndroid: '7.0',
   developerUrl: 'https://leankar.dev',
   supportEmail: 'leankar.dev@gmail.com',
   playStoreUrl: 'https://play.google.com/store/apps/details?id=leankar.dev.word_evolution',
   privacyUrl: 'https://leankar-dev.github.io/word_evolution_privacy_policy/',
-  video: { source: '/video/word-evolution.mp4', poster: '/video/word-evolution-poster.jpg' },
+  video: {
+    source: '/video/word-evolution.mp4',
+    poster: '/video/word-evolution-poster.jpg',
+    uploadDate: '2026-12-28',
+    duration: 'PT1M10S',
+  },
 } as const;
 
 export const mainSitePaths: Record<Locale, string> = {

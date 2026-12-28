@@ -15,7 +15,7 @@ const t = getDictionary(locale);
 const mailto = `mailto:${site.supportEmail}?subject=${encodeURIComponent(t.support.subject)}`;
 ---
 
-<BaseLayout locale={locale} page="support" title={t.meta.support.title} description={t.meta.support.description}>
+<BaseLayout locale={locale} page="support">
   <div class="container-page grid grid-cols-[minmax(0,1fr)] py-[48px] md:py-[72px]">
     <PageTitle title={t.support.title} intro={t.support.intro}>
       <TextLink locale={locale} href={localizedPath(locale, 'faq')}>{t.support.faqLink}</TextLink>

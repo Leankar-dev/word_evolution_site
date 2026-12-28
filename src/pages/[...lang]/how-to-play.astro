@@ -34,7 +34,7 @@ const rewardRows: { reason: string; coins?: number; xp?: number }[] = [
 const index = Object.entries({ words, levels, hints, rewards, titles, saving }).map(([id, { title }]) => ({ id, title }));
 ---
 
-<BaseLayout locale={locale} page="how-to-play" title={t.meta.howToPlay.title} description={t.meta.howToPlay.description}>
+<BaseLayout locale={locale} page="how-to-play">
   <div class="container-page grid grid-cols-[minmax(0,1fr)] py-[48px] md:py-[72px]">
     <div class="grid gap-[24px]">
       <PageTitle title={t.howToPlay.title} intro={t.howToPlay.intro} />

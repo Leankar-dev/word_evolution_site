@@ -173,12 +173,13 @@ test('changes category', async ({ page }) => {
 test('stores nothing and sends nothing', async ({ page, context }) => {
   const sent: string[] = [];
   page.on('request', (request) => {
-    const { origin, search } = new URL(request.url());
+    const { origin, pathname, search } = new URL(request.url());
     const isStaticFile =
       request.method() === 'GET' &&
       origin === 'http://localhost:4321' &&
       search === '' &&
-      ['document', 'stylesheet', 'script', 'font', 'image'].includes(request.resourceType());
+      (['document', 'stylesheet', 'script', 'font', 'image'].includes(request.resourceType()) ||
+        ['/site.webmanifest', '/favicon.ico'].includes(pathname));
     if (!isStaticFile) sent.push(`${request.method()} ${request.resourceType()} ${request.url()}`);
   });
   const demo = await openDemo(page);

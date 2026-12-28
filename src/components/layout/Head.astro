@@ -2,29 +2,26 @@
 import '@fontsource/atkinson-hyperlegible-next/latin-700.css';
 import headingFont from '@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff2?url';
 import '@/styles/global.css';
-import type { LanguageLinks } from '@/lib/seo';
 import { themeInitScript } from '@/lib/theme';
 import { themeCss, themes } from '@/styles/tokens';
 
 interface Props {
   title: string;
-  description?: string;
   noindex?: boolean;
-  links?: LanguageLinks;
 }
 
-const { title, description, noindex = false, links } = Astro.props;
+const { title, noindex = false } = Astro.props;
 ---
 
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{title}</title>
-{description && <meta name="description" content={description} />}
 {noindex && <meta name="robots" content="noindex" />}
-{links && <link rel="canonical" href={links.canonical} />}
-{links?.alternates.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
 <meta name="theme-color" content={themes.light.paper} media="(prefers-color-scheme: light)" data-scheme="light" />
 <meta name="theme-color" content={themes.dark.paper} media="(prefers-color-scheme: dark)" data-scheme="dark" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <style is:inline set:html={themeCss()}></style>
 <script is:inline set:html={themeInitScript}></script>
 <link rel="preload" as="font" type="font/woff2" href={headingFont} crossorigin />

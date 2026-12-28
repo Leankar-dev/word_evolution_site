@@ -21,7 +21,7 @@ const groups = Object.entries(t.faq.groups).map(([id, { title, items }]) => ({
 }));
 ---
 
-<BaseLayout locale={locale} page="faq" title={t.meta.faq.title} description={t.meta.faq.description}>
+<BaseLayout locale={locale} page="faq">
   <div class="container-page grid grid-cols-[minmax(0,1fr)] py-[48px] md:py-[72px]">
     <div class="grid gap-[24px]">
       <PageTitle title={t.faq.title} />
