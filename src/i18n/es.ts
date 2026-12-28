@@ -133,9 +133,9 @@ export const es: Dictionary = {
   },
   progress: {
     title: 'Cada victoria cuenta',
-    intro: 'Ganas XP para subir de nivel y monedas para cambiar por pistas.',
+    intro: 'Ganas XP para subir de nivel y monedas para canjear por pistas.',
     example:
-      'Ejemplo: una victoria en Fácil, la primera del día, sin pistas y sin trazos inválidos, vale {xp} XP y {coins} monedas.',
+      'Ejemplo: una victoria en Fácil, la primera del día, sin pistas y sin trazos no válidos, vale {xp} XP y {coins} monedas.',
     titles: 'Hay siete títulos de jugador, de Principiante a Inmortal.',
     statistics:
       'Las estadísticas muestran partidas, mejor tiempo y racha de victorias, además de los números por categoría y por nivel.',
@@ -226,7 +226,7 @@ export const es: Dictionary = {
     },
   },
   about: {
-    title: 'Quién la hace',
+    title: 'Quién está detrás',
     story:
       'Soy Leankar.dev, desarrollador móvil. Hago apps para Android con Flutter y las publico en Google Play. En Word Evolution, la idea es abrir, elegir un tema y empezar a buscar.',
     invite: '¿Encontraste un error, tienes una idea o quieres sugerir una categoría? Escríbeme.',
@@ -267,7 +267,7 @@ export const es: Dictionary = {
           boards: {
             question: '¿Se repiten los tableros?',
             answer:
-              'Cada partida sortea las palabras, las posiciones y las letras de alrededor. Ver el mismo tablero dos veces es muy improbable.',
+              'Cada partida elige al azar las palabras, las posiciones y las letras de alrededor. Ver el mismo tablero dos veces es muy improbable.',
           },
           repeat: {
             question: '¿Se repiten las palabras?',
@@ -282,7 +282,7 @@ export const es: Dictionary = {
           accents: {
             question: '¿Por qué las palabras aparecen sin tilde?',
             answer:
-              'Para que cada casilla tenga una letra simple, de la A a la Z. LEÓN, por ejemplo, aparece como LEON, en la lista y en el tablero.',
+              'Para que cada casilla tenga una letra simple, de la A a la Z. LEÓN, por ejemplo, aparece como LEON, y la Ñ aparece como N: PIÑA se ve como PINA.',
           },
           resume: {
             question: '¿Puedo parar y continuar después?',
@@ -302,7 +302,7 @@ export const es: Dictionary = {
           coins: {
             question: '¿Cómo gano monedas?',
             answer:
-              'Ganando partidas: {easyCoins} en Fácil, {mediumCoins} en Medio y {hardCoins} en Difícil. La primera victoria del día suma {firstOfDayCoins}, y ganar sin trazos inválidos suma {noInvalidCoins}.',
+              'Ganando partidas: {easyCoins} en Fácil, {mediumCoins} en Medio y {hardCoins} en Difícil. La primera victoria del día suma {firstOfDayCoins}, y ganar sin trazos no válidos suma {noInvalidCoins}.',
           },
           giveUp: {
             question: '¿Qué pasa si abandono?',
@@ -349,7 +349,7 @@ export const es: Dictionary = {
             answer: 'Sí, puedes jugar sin internet. Solo los anuncios usan conexión.',
           },
           newPhone: {
-            question: 'Si cambio de móvil, ¿pierdo el progreso?',
+            question: 'Si cambio de teléfono, ¿pierdo el progreso?',
             answer:
               'El progreso se queda en el dispositivo. La copia de seguridad de Android puede incluir los datos de la app, pero no garantizamos la recuperación.',
           },
@@ -381,7 +381,7 @@ export const es: Dictionary = {
       items: [
         'Arrastra en línea recta, de la primera letra a la última o de la última a la primera.',
         'La palabra se reconoce en cuanto el trazo se completa.',
-        'La lista y el tablero muestran las palabras sin tilde.',
+        'La lista y el tablero muestran las palabras sin tilde, y la Ñ aparece como N.',
         'Solo vale la palabra que la app colocó en el tablero. Si las mismas letras aparecen en otro lugar por casualidad, el trazo no cuenta.',
       ],
     },
@@ -407,9 +407,9 @@ export const es: Dictionary = {
       victory: 'Victoria en {level}',
       firstOfDay: 'Primera victoria del día',
       noHints: 'Sin usar pistas',
-      noInvalid: 'Sin trazos inválidos',
+      noInvalid: 'Sin trazos no válidos',
       invalid:
-        'Un trazo inválido es el que cambia de dirección a mitad de camino o supera el largo de la palabra más larga. Marcar letras equivocadas en línea recta y soltar no quita la bonificación.',
+        'Un trazo no válido es el que cambia de dirección a mitad de camino o supera el largo de la palabra más larga. Marcar letras equivocadas en línea recta y soltar no quita la bonificación.',
     },
     titles: {
       title: 'Los siete títulos',

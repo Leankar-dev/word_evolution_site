@@ -82,7 +82,7 @@ export const fr: Dictionary = {
   demo: {
     title: 'Essayez',
     intro:
-      'Faites glisser sur les lettres, ou touchez la première puis la dernière. C’est une démonstration du niveau Facile\u00a0: les mots vont vers la droite ou vers le bas.',
+      'Faites glisser le doigt ou la souris sur les lettres, ou touchez la première puis la dernière. C’est une démonstration du niveau Facile\u00a0: les mots vont vers la droite ou vers le bas.',
     keyboard:
       'Au clavier\u00a0: les flèches déplacent, Entrée marque le début et la fin, Échap annule.',
     noScript:
@@ -111,7 +111,7 @@ export const fr: Dictionary = {
   levels: {
     title: 'Du 10×10 au 15×15',
     intro:
-      'En Facile, les mots vont vers la droite ou vers le bas. En Moyen, deux diagonales s’ajoutent. En Difficile, ils apparaissent dans les huit directions, y compris à l’envers.',
+      'Au niveau Facile, les mots vont vers la droite ou vers le bas. Au niveau Moyen, deux diagonales s’ajoutent. Au niveau Difficile, ils apparaissent dans les huit directions, y compris à l’envers.',
     size: '{size}×{size}',
     summary: '{minWords} à {maxWords} mots, de {minLetters} à {maxLetters} lettres',
     easy: {
@@ -137,13 +137,13 @@ export const fr: Dictionary = {
     title: 'Chaque victoire compte',
     intro: 'Vous gagnez des XP pour monter de niveau et des pièces à échanger contre des indices.',
     example:
-      'Exemple\u00a0: une victoire en Facile, la première du jour, sans indice ni tracé invalide, rapporte {xp} XP et {coins} pièces.',
+      'Exemple\u00a0: une victoire au niveau Facile, la première du jour, sans indice ni tracé invalide, rapporte {xp} XP et {coins} pièces.',
     titles: 'Il y a sept titres de joueur, de Débutant à Immortel.',
     statistics:
       'Les statistiques montrent les parties, le meilleur temps et la série de victoires, ainsi que les chiffres par catégorie et par niveau.',
   },
   privacy: {
-    title: 'Sans inscription, et vous décidez pour les publicités',
+    title: 'Sans inscription, et pour les publicités, c’est vous qui décidez',
     device: 'Votre progression reste sur l’appareil\u00a0; la sauvegarde d’Android peut l’inclure.',
     ads:
       'L’application pose la question des publicités à la première ouverture. Si vous refusez, il n’y a pas de publicité.',
@@ -194,16 +194,16 @@ export const fr: Dictionary = {
     download: 'Télécharger la vidéo',
     transcript: 'Transcription de la vidéo',
     note:
-      'La vidéo est en portugais, avec musique et effets, sans narration. Voici ses textes et ses scènes, traduits\u00a0:',
+      'La vidéo est en portugais, avec musique et effets, sans voix off. Voici ses textes et ses scènes, traduits\u00a0:',
     lines: [
       '0:00 · «\u00a0Avez-vous déjà joué deux fois aux mêmes mots mêlés\u00a0? Ici, chaque partie est une nouvelle grille.\u00a0» Trois grilles différentes alternent.',
       '0:04 · «\u00a0Une nouvelle grille à chaque partie. Des grilles générées sur le moment.\u00a0» Le logo et l’écran d’accueil apparaissent.',
       '0:10 · «\u00a03 niveaux de difficulté\u00a0: Facile 10×10, Moyen 12×12, Difficile 15×15. 10 catégories au choix.\u00a0»',
-      '0:18 · «\u00a0À chaque partie, une nouvelle grille. Générée sur le moment, à partir de zéro.\u00a0» Une partie en Moyen commence.',
+      '0:18 · «\u00a0À chaque partie, une nouvelle grille. Générée sur le moment, à partir de zéro.\u00a0» Une partie au niveau Moyen commence.',
       '0:21 · «\u00a0Faites glisser et trouvez. Passez le doigt sur les lettres.\u00a0»',
       '0:26 · «\u00a0Bloqué\u00a0? Utilisez un indice. Chaque indice coûte 30 pièces.\u00a0»',
       '0:31 · «\u00a0Mot après mot, jusqu’à la victoire.\u00a0»',
-      '0:38 · «\u00a0Jusqu’à 15×15. Pour les vrais maîtres. 11–15 mots par grille.\u00a0» Une partie en Difficile, en accéléré.',
+      '0:38 · «\u00a0Jusqu’à 15×15. Pour les vrais maîtres. 11–15 mots par grille.\u00a0» Une partie au niveau Difficile, en accéléré.',
       '0:46 · «\u00a0Victoire\u00a0! +170 XP, +65 pièces. Jouez, progressez et gagnez des pièces.\u00a0»',
       '0:50 · «\u00a0Suivez votre évolution. Niveau et pièces, statistiques par catégorie, meilleur temps et série de victoires.\u00a0»',
       '0:56 · «\u00a05 langues. Choisissez la vôtre.\u00a0» La langue de l’application change dans l’écran des paramètres.',
@@ -226,7 +226,7 @@ export const fr: Dictionary = {
     },
   },
   about: {
-    title: 'Qui l’a créé',
+    title: 'Qui est derrière l’application',
     story:
       'Je suis Leankar.dev, développeur mobile. Je crée des applications Android avec Flutter et je les publie sur Google Play. Avec Word Evolution, l’idée est d’ouvrir, de choisir un thème et de commencer à chercher.',
     invite:
@@ -303,7 +303,7 @@ export const fr: Dictionary = {
           coins: {
             question: 'Comment gagner des pièces\u00a0?',
             answer:
-              'En gagnant des parties\u00a0: {easyCoins} en Facile, {mediumCoins} en Moyen et {hardCoins} en Difficile. La première victoire du jour ajoute {firstOfDayCoins}, et gagner sans tracé invalide ajoute {noInvalidCoins}.',
+              'En gagnant des parties\u00a0: {easyCoins} au niveau Facile, {mediumCoins} au niveau Moyen et {hardCoins} au niveau Difficile. La première victoire du jour ajoute {firstOfDayCoins}, et gagner sans tracé invalide ajoute {noInvalidCoins}.',
           },
           giveUp: {
             question: 'Que se passe-t-il si j’abandonne\u00a0?',
@@ -381,7 +381,7 @@ export const fr: Dictionary = {
       title: 'Trouver un mot',
       diagram: '{word} marqué sur une ligne, avec une flèche dans chaque sens',
       items: [
-        'Faites glisser en ligne droite, de la première lettre à la dernière ou de la dernière à la première.',
+        'Faites glisser le doigt en ligne droite, de la première lettre à la dernière ou de la dernière à la première.',
         'Le mot est reconnu dès que le tracé est complet.',
         'La liste et la grille montrent les mots sans accent.',
         'Seul compte le mot placé par l’application. Si les mêmes lettres apparaissent ailleurs par hasard, le tracé est ignoré.',
@@ -406,7 +406,7 @@ export const fr: Dictionary = {
       coins: 'Pièces',
       xp: 'XP',
       none: 'rien',
-      victory: 'Victoire en {level}',
+      victory: 'Victoire au niveau {level}',
       firstOfDay: 'Première victoire du jour',
       noHints: 'Sans indice',
       noInvalid: 'Sans tracé invalide',

@@ -63,7 +63,7 @@ export const en: Dictionary = {
     title: 'Word search with a new board every game',
     lead: 'Choose from ten categories and three levels. If you get stuck, ask for a hint.',
     tryDemo: 'Play right here',
-    languageNotice: 'The app opens in Portuguese. To change it: menu ☰ > Configurações > Idioma.',
+    languageNotice: 'The app opens in Portuguese. To change the language: menu ☰ > Configurações > Idioma.',
   },
   categories: {
     animals: 'Animals',
@@ -95,7 +95,7 @@ export const en: Dictionary = {
     newBoard: 'New board',
     newBoardReady: 'New board: {category}, {count} words.',
     started: 'Start marked: {cell}.',
-    cancelled: 'Selection cancelled.',
+    cancelled: 'Selection canceled.',
     missed: 'Not a word on the list.',
     repeated: '{word} was already found.',
     found: '{word} found. {count} left.',
@@ -133,7 +133,7 @@ export const en: Dictionary = {
     title: 'Every win counts',
     intro: 'You earn XP to level up and coins to spend on hints.',
     example:
-      'Example: a win on Easy, the first of the day, with no hints and no invalid stroke, is worth {xp} XP and {coins} coins.',
+      'Example: a win on Easy, the first of the day, with no hints and no invalid swipe, is worth {xp} XP and {coins} coins.',
     titles: 'There are seven player titles, from Beginner to Immortal.',
     statistics:
       'Statistics show games, best time and winning streak, plus the numbers by category and by level.',
@@ -259,7 +259,7 @@ export const en: Dictionary = {
           boards: {
             question: 'Do boards repeat?',
             answer:
-              'Every game draws the words, their positions and the letters around them. Seeing the same board twice is very unlikely.',
+              'Every game picks the words, their positions and the letters around them at random. Seeing the same board twice is very unlikely.',
           },
           repeat: {
             question: 'Do words repeat?',
@@ -294,7 +294,7 @@ export const en: Dictionary = {
           coins: {
             question: 'How do I earn coins?',
             answer:
-              'By winning games: {easyCoins} on Easy, {mediumCoins} on Medium and {hardCoins} on Hard. The first win of the day adds {firstOfDayCoins}, and winning with no invalid stroke adds {noInvalidCoins}.',
+              'By winning games: {easyCoins} on Easy, {mediumCoins} on Medium and {hardCoins} on Hard. The first win of the day adds {firstOfDayCoins}, and winning with no invalid swipe adds {noInvalidCoins}.',
           },
           giveUp: {
             question: 'What happens if I give up?',
@@ -371,9 +371,9 @@ export const en: Dictionary = {
       diagram: '{word} marked in a row, with an arrow in each direction',
       items: [
         'Drag in a straight line, from the first letter to the last or from the last to the first.',
-        'The word is recognised as soon as the stroke is complete.',
+        'The word is recognized as soon as the swipe is complete.',
         'The list and the board show words without accents.',
-        'Only the word the app placed on the board counts. If the same letters happen to appear elsewhere, the stroke is ignored.',
+        'Only the word the app placed on the board counts. If the same letters happen to appear elsewhere, the swipe is ignored.',
       ],
     },
     levels: {
@@ -398,9 +398,9 @@ export const en: Dictionary = {
       victory: 'Win on {level}',
       firstOfDay: 'First win of the day',
       noHints: 'No hints used',
-      noInvalid: 'No invalid stroke',
+      noInvalid: 'No invalid swipe',
       invalid:
-        'An invalid stroke is one that changes direction midway or runs longer than the longest word. Marking wrong letters in a straight line and letting go doesn’t cost you the bonus.',
+        'An invalid swipe is one that changes direction midway or runs longer than the longest word. Marking wrong letters in a straight line and letting go doesn’t cost you the bonus.',
     },
     titles: {
       title: 'The seven titles',

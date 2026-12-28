@@ -7,7 +7,7 @@ Website do **Word Evolution**, caça-palavras para Android desenvolvido por [Lea
 
 ## Estado
 
-Pronto para publicar em `https://wordevolution.leankar.dev`. As páginas existem nos cinco idiomas, e os testes passam no Windows e em Linux. Falta a revisão dos textos em inglês, espanhol, francês e italiano.
+Pronto para publicar em `https://wordevolution.leankar.dev`. As páginas existem nos cinco idiomas, com os textos aprovados, e os testes passam no Windows, em Linux e no GitHub Actions.
 
 ## O que o site tem
 

@@ -107,7 +107,7 @@ export const it: Dictionary = {
   levels: {
     title: 'Dal 10×10 al 15×15',
     intro:
-      'In Facile, le parole vanno verso destra o verso il basso. In Medio si aggiungono due diagonali. In Difficile compaiono in tutte e otto le direzioni, anche al contrario.',
+      'Al livello Facile, le parole vanno verso destra o verso il basso. Al livello Medio si aggiungono due diagonali. Al livello Difficile compaiono in tutte e otto le direzioni, anche al contrario.',
     size: '{size}×{size}',
     summary: 'Da {minWords} a {maxWords} parole, da {minLetters} a {maxLetters} lettere',
     easy: {
@@ -133,7 +133,7 @@ export const it: Dictionary = {
     title: 'Ogni vittoria conta',
     intro: 'Ottieni XP per salire di livello e monete da scambiare con indizi.',
     example:
-      'Esempio: una vittoria in Facile, la prima del giorno, senza indizi e senza tratti non validi, vale {xp} XP e {coins} monete.',
+      'Esempio: una vittoria al livello Facile, la prima del giorno, senza indizi e senza tratti non validi, vale {xp} XP e {coins} monete.',
     titles: 'Ci sono sette titoli del giocatore, da Principiante a Immortale.',
     statistics:
       'Le statistiche mostrano partite, miglior tempo e serie di vittorie, oltre ai numeri per categoria e per livello.',
@@ -193,11 +193,11 @@ export const it: Dictionary = {
       '0:00 · «Hai mai giocato due volte allo stesso crucipuzzle? Qui ogni partita è una griglia nuova.» Tre griglie diverse si alternano.',
       '0:04 · «Una griglia nuova a ogni partita. Griglie generate al momento.» Compaiono il logo e la schermata iniziale.',
       '0:10 · «3 livelli di difficoltà: Facile 10×10, Medio 12×12, Difficile 15×15. 10 categorie tra cui scegliere.»',
-      '0:18 · «A ogni partita, una griglia nuova. Generata al momento, da zero.» Inizia una partita in Medio.',
+      '0:18 · «A ogni partita, una griglia nuova. Generata al momento, da zero.» Inizia una partita al livello Medio.',
       '0:21 · «Trascina e trova. Fai scorrere il dito sulle lettere.»',
       '0:26 · «Bloccato? Usa un indizio. Ogni indizio costa 30 monete.»',
       '0:31 · «Parola per parola, fino alla vittoria.»',
-      '0:38 · «Fino a 15×15. Per veri maestri. 11–15 parole per griglia.» Una partita in Difficile, accelerata.',
+      '0:38 · «Fino a 15×15. Per veri maestri. 11–15 parole per griglia.» Una partita al livello Difficile, accelerata.',
       '0:46 · «Vittoria! +170 XP, +65 monete. Gioca, migliora e guadagna monete.»',
       '0:50 · «Segui i tuoi progressi. Livello e monete, statistiche per categoria, miglior tempo e serie di vittorie.»',
       '0:56 · «5 lingue. Scegli la tua.» La lingua dell’app cambia nella schermata delle impostazioni.',
@@ -220,7 +220,7 @@ export const it: Dictionary = {
     },
   },
   about: {
-    title: 'Chi lo realizza',
+    title: 'Chi c’è dietro l’app',
     story:
       'Sono Leankar.dev, sviluppatore mobile. Creo app Android con Flutter e le pubblico su Google Play. Con Word Evolution, l’idea è aprire, scegliere un argomento e iniziare a cercare.',
     invite: 'Hai trovato un errore, hai un’idea o vuoi suggerire una categoria? Scrivimi.',
@@ -261,7 +261,7 @@ export const it: Dictionary = {
           boards: {
             question: 'Le griglie si ripetono?',
             answer:
-              'Ogni partita sorteggia le parole, le posizioni e le lettere intorno. Vedere due volte la stessa griglia è molto improbabile.',
+              'Ogni partita sceglie a caso le parole, le posizioni e le lettere intorno. Vedere due volte la stessa griglia è molto improbabile.',
           },
           repeat: {
             question: 'Le parole si ripetono?',
@@ -296,7 +296,7 @@ export const it: Dictionary = {
           coins: {
             question: 'Come ottengo monete?',
             answer:
-              'Vincendo partite: {easyCoins} in Facile, {mediumCoins} in Medio e {hardCoins} in Difficile. La prima vittoria del giorno aggiunge {firstOfDayCoins}, e vincere senza tratti non validi aggiunge {noInvalidCoins}.',
+              'Vincendo partite: {easyCoins} al livello Facile, {mediumCoins} al livello Medio e {hardCoins} al livello Difficile. La prima vittoria del giorno aggiunge {firstOfDayCoins}, e vincere senza tratti non validi aggiunge {noInvalidCoins}.',
           },
           giveUp: {
             question: 'Cosa succede se abbandono?',
@@ -398,7 +398,7 @@ export const it: Dictionary = {
       coins: 'Monete',
       xp: 'XP',
       none: 'niente',
-      victory: 'Vittoria in {level}',
+      victory: 'Vittoria al livello {level}',
       firstOfDay: 'Prima vittoria del giorno',
       noHints: 'Senza usare indizi',
       noInvalid: 'Senza tratti non validi',
