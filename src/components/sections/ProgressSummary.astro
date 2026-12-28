@@ -1,0 +1,26 @@
+---
+import ScreenFigure from '@/components/ui/ScreenFigure.astro';
+import Section from '@/components/ui/Section.astro';
+import { easyVictoryExample } from '@/config/game';
+import type { Locale } from '@/i18n/config';
+import { format } from '@/i18n/format';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<Section id="progress" title={t.progress.title} intro={t.progress.intro}>
+  <div class="grid grid-cols-[minmax(0,1fr)] items-start gap-[32px] md:grid-cols-[minmax(0,1fr)_260px] md:gap-[72px]">
+    <div class="grid max-w-[60ch] gap-[16px]">
+      <p class="rounded-card bg-paper p-[16px] md:p-[24px]">{format(t.progress.example, easyVictoryExample)}</p>
+      <p>{t.progress.titles}</p>
+      <p>{t.progress.statistics}</p>
+    </div>
+    <ScreenFigure locale={locale} screen="statistics" sizes="260px" class="max-w-[260px] max-md:justify-self-center" />
+  </div>
+</Section>

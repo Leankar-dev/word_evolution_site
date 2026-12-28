@@ -1,0 +1,59 @@
+---
+import DirectionDiagram from '@/components/ui/DirectionDiagram.astro';
+import Section from '@/components/ui/Section.astro';
+import TextLink from '@/components/ui/TextLink.astro';
+import type { Locale } from '@/i18n/config';
+import { format } from '@/i18n/format';
+import { getDictionary, localizedPath } from '@/i18n/utils';
+import { levels } from '@/puzzle/levels';
+import { levelIds } from '@/puzzle/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+const colors = { easy: 'text-easy', medium: 'text-medium', hard: 'text-hard' };
+const rows = levelIds.map((id) => {
+  const { size, wordCount, wordLength, directions } = levels[id];
+  return {
+    ...t.levels[id],
+    color: colors[id],
+    arrows: directions,
+    size: format(t.levels.size, { size }),
+    summary: format(t.levels.summary, {
+      minWords: wordCount.min,
+      maxWords: wordCount.max,
+      minLetters: wordLength.min,
+      maxLetters: wordLength.max,
+    }),
+  };
+});
+---
+
+<Section id="levels" title={t.levels.title} intro={t.levels.intro}>
+  <ul class="grid gap-[12px]">
+    {
+      rows.map(({ name, color, arrows, size, summary, directions }) => (
+        <li class="grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-x-[16px] gap-y-[8px] rounded-card bg-paper p-[16px] lg:grid-cols-[auto_130px_110px_auto_minmax(0,1fr)] lg:gap-x-[24px] lg:px-[24px]">
+          <span
+            aria-hidden="true"
+            class:list={['grid size-[48px] place-items-center rounded-control border-2 border-current font-heading text-[1.375rem] font-bold', color]}
+          >
+            {name.charAt(0)}
+          </span>
+          <h3>{name}</h3>
+          <p class:list={['font-heading text-[1.5rem] leading-none font-bold', color]}>{size}</p>
+          <span class:list={['max-lg:col-start-3 max-lg:row-start-2', color]}>
+            <DirectionDiagram directions={arrows} />
+          </span>
+          <p class="text-soft max-lg:col-span-2 max-lg:col-start-1 max-lg:row-start-2">
+            {summary}. {directions}.
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+  <TextLink locale={locale} href={localizedPath(locale, 'how-to-play')}>{t.levels.more}</TextLink>
+</Section>

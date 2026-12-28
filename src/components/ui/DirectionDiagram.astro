@@ -1,0 +1,29 @@
+---
+import { directionDeltas } from '@/puzzle/directions';
+import type { Direction } from '@/puzzle/types';
+
+interface Props {
+  directions: readonly Direction[];
+}
+
+const { directions } = Astro.props;
+const angles = directions.map((direction) => {
+  const { row, col } = directionDeltas[direction];
+  return (Math.atan2(row, col) * 180) / Math.PI;
+});
+---
+
+<svg
+  viewBox="0 0 72 72"
+  class="size-[64px] shrink-0"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.5"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  focusable="false"
+>
+  <circle cx="36" cy="36" r="4" fill="currentColor" stroke="none"></circle>
+  {angles.map((angle) => <path d="M45 36H64M57 31l7 5l-7 5" transform={`rotate(${angle} 36 36)`} />)}
+</svg>

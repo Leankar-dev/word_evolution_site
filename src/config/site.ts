@@ -7,6 +7,7 @@ export const site = {
   supportEmail: 'leankar.dev@gmail.com',
   playStoreUrl: 'https://play.google.com/store/apps/details?id=leankar.dev.word_evolution',
   privacyUrl: 'https://leankar-dev.github.io/word_evolution_privacy_policy/',
+  video: { source: '/video/word-evolution.mp4', poster: '/video/word-evolution-poster.jpg' },
 } as const;
 
 export const mainSitePaths: Record<Locale, string> = {

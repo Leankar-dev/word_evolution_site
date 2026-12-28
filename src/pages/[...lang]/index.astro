@@ -1,6 +1,18 @@
 ---
+import About from '@/components/sections/About.astro';
+import CategoryList from '@/components/sections/CategoryList.astro';
+import DownloadCTA from '@/components/sections/DownloadCTA.astro';
+import FAQList from '@/components/sections/FAQList.astro';
+import Hero from '@/components/sections/Hero.astro';
+import LevelComparison from '@/components/sections/LevelComparison.astro';
+import PrivacySummary from '@/components/sections/PrivacySummary.astro';
+import ProgressSummary from '@/components/sections/ProgressSummary.astro';
+import PuzzleDemo from '@/components/sections/PuzzleDemo.astro';
+import Requirements from '@/components/sections/Requirements.astro';
+import ScreenshotGallery from '@/components/sections/ScreenshotGallery.astro';
+import VideoSection from '@/components/sections/VideoSection.astro';
 import type { Locale } from '@/i18n/config';
-import { getDictionary, getLocalePaths, playStoreUrl } from '@/i18n/utils';
+import { getDictionary, getLocalePaths } from '@/i18n/utils';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 
 export const getStaticPaths = getLocalePaths;
@@ -10,12 +22,20 @@ const t = getDictionary(locale);
 ---
 
 <BaseLayout locale={locale} page="home" title={t.meta.home.title} description={t.meta.home.description}>
-  <div class="container-page grid justify-items-start gap-[20px] py-[48px]">
-    <h1>{t.hero.title}</h1>
-    <p>{t.hero.lead}</p>
-    <a href={playStoreUrl(locale, 'hero')} target="_blank" rel="noopener" class="button button-primary">
-      {t.hero.download}
-      <span class="sr-only">({t.a11y.opensInNewTab})</span>
-    </a>
+  <Hero locale={locale} />
+  <div class="container-page pb-[48px] md:pb-[72px]">
+    <PuzzleDemo locale={locale} />
+    <LevelComparison locale={locale} />
+    <CategoryList locale={locale} />
+    <ProgressSummary locale={locale} />
+    <PrivacySummary locale={locale} />
+    <ScreenshotGallery locale={locale} />
+    <VideoSection locale={locale} />
+    <div class="grid grid-cols-[minmax(0,1fr)] lg:grid-cols-2 lg:gap-x-[72px]">
+      <Requirements locale={locale} />
+      <About locale={locale} />
+    </div>
+    <FAQList locale={locale} />
+    <DownloadCTA locale={locale} />
   </div>
 </BaseLayout>

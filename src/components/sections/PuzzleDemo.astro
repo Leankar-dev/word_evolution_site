@@ -1,0 +1,121 @@
+---
+import LetterGrid from '@/components/ui/LetterGrid.astro';
+import PlayStoreBadge from '@/components/ui/PlayStoreBadge.astro';
+import Section from '@/components/ui/Section.astro';
+import { hintCost } from '@/config/game';
+import type { DemoData } from '@/demo/ui';
+import type { Locale } from '@/i18n/config';
+import { format } from '@/i18n/format';
+import { getDictionary } from '@/i18n/utils';
+import { generateBoard } from '@/puzzle/generate-board';
+import { demoCategories, type WordLists } from '@/puzzle/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+const { words } = (await import(`../../puzzle/words/${locale}.ts`)) as { words: WordLists };
+const [category] = demoCategories;
+const seed = 7;
+const board = generateBoard({ level: 'easy', locale, words: words[category], seed });
+const { animals, foods, sports } = t.categories;
+const data: DemoData = {
+  locale,
+  seed,
+  category,
+  words,
+  categories: { animals, foods, sports },
+  text: t.demo,
+};
+const embeddedData = JSON.stringify(data).replaceAll('<', '\\u003c');
+---
+
+<Section id="play" title={t.demo.title} intro={t.demo.intro}>
+  <div class="demo" data-demo>
+    <script is:inline type="application/json" data-demo-data set:html={embeddedData} />
+
+    <div class="grid content-start gap-[16px] md:col-start-2 md:self-end">
+      <div role="group" aria-label={t.demo.chooseCategory} class="hidden flex-wrap gap-[8px] js:flex">
+        {
+          demoCategories.map((id) => (
+            <button
+              type="button"
+              class="button button-quiet"
+              data-demo-category={id}
+              aria-pressed={id === category ? 'true' : 'false'}
+            >
+              {t.categories[id]}
+            </button>
+          ))
+        }
+      </div>
+      <div class="grid gap-[8px]">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-[16px]">
+          <h3 id="demo-words">{t.demo.words}</h3>
+          <p class="hidden text-[0.9375rem] text-soft js:block" data-demo-progress>
+            {format(t.demo.progress, { found: 0, total: board.words.length })}
+          </p>
+        </div>
+        <ul class="flex flex-wrap gap-[8px]" aria-labelledby="demo-words" data-demo-words>
+          {
+            board.words.map(({ text }) => (
+              <li class="word" data-word={text}>
+                <span data-word-text>{text}</span>
+                <span class="sr-only" data-word-found hidden>
+                  {t.demo.wordFound}
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-md:mx-[-10px] md:col-start-1 md:row-span-2 md:row-start-1">
+      <LetterGrid
+        grid={board.grid}
+        label={format(t.demo.board, { category: t.categories[category] })}
+        cellLabel={t.demo.cell}
+        describedBy="demo-keyboard"
+      />
+    </div>
+
+    <div class="grid content-start gap-[12px] md:col-start-2">
+      <p class="text-soft js:hidden">{t.demo.noScript}</p>
+      <div class="hidden flex-wrap gap-[8px] js:flex">
+        <button type="button" class="button button-quiet" aria-describedby="demo-hint" data-demo-hint>{t.demo.hint}</button>
+        <button type="button" class="button button-quiet" data-demo-new>{t.demo.newBoard}</button>
+      </div>
+      <p id="demo-hint" class="hidden text-[0.9375rem] text-soft js:block">
+        {format(t.demo.hintNote, { cost: hintCost })}
+      </p>
+      <p id="demo-keyboard" class="hidden text-[0.9375rem] text-soft js:block">{t.demo.keyboard}</p>
+      <div class="grid justify-items-start gap-[12px] border-t border-line pt-[16px]" data-demo-finished hidden>
+        <h3>{t.demo.finished}</h3>
+        <p>{t.demo.finishedText}</p>
+        <button type="button" class="button button-primary" data-demo-new>{t.demo.newBoard}</button>
+        <PlayStoreBadge locale={locale} placement="demo" />
+      </div>
+      <p role="status" class="sr-only" data-demo-status></p>
+    </div>
+  </div>
+</Section>
+
+<script>
+  const demo = document.querySelector<HTMLElement>('[data-demo]');
+
+  if (demo) {
+    const observer = new IntersectionObserver(
+      async (entries) => {
+        if (!entries.some(({ isIntersecting }) => isIntersecting)) return;
+        observer.disconnect();
+        const { mountDemo } = await import('@/demo/ui');
+        mountDemo(demo);
+      },
+      { rootMargin: '600px' },
+    );
+    observer.observe(demo);
+  }
+</script>

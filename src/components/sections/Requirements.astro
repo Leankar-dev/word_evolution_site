@@ -1,0 +1,24 @@
+---
+import Section from '@/components/ui/Section.astro';
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { title, ...entries } = getDictionary(Astro.props.locale).requirements;
+---
+
+<Section id="requirements" title={title}>
+  <dl class="grid gap-[16px]">
+    {
+      Object.values(entries).map(({ term, value }) => (
+        <div>
+          <dt class="font-semibold">{term}</dt>
+          <dd class="max-w-[60ch] text-soft">{value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+</Section>

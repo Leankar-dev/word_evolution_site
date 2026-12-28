@@ -1,0 +1,24 @@
+---
+import PlayStoreBadge from '@/components/ui/PlayStoreBadge.astro';
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<section aria-labelledby="download-title" class="section">
+  <div
+    class="grid gap-[16px] rounded-panel bg-paper p-[24px] md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:p-[48px]"
+  >
+    <div class="grid gap-[8px]">
+      <h2 id="download-title">{t.download.title}</h2>
+      <p class="text-soft">{t.download.text}</p>
+    </div>
+    <PlayStoreBadge locale={locale} placement="final" />
+  </div>
+</section>

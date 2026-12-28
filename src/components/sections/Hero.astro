@@ -1,0 +1,44 @@
+---
+import PlayStoreBadge from '@/components/ui/PlayStoreBadge.astro';
+import ScreenFigure from '@/components/ui/ScreenFigure.astro';
+import { defaultLocale, type Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<div class="band">
+  <div
+    class="container-page grid grid-cols-[minmax(0,1fr)] gap-[32px] pt-[32px] md:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] md:items-end"
+  >
+    <div class="grid justify-items-start gap-[16px] md:self-center md:pb-[48px]">
+      <h1>{t.hero.title}</h1>
+      <p class="max-w-[36ch] text-[1.1875rem]">{t.hero.lead}</p>
+      <div class="flex flex-wrap items-center gap-x-[24px] gap-y-[8px]">
+        <PlayStoreBadge locale={locale} placement="hero" />
+        <a href="#play" class="inline-flex min-h-[44px] items-center font-semibold underline underline-offset-4">
+          {t.hero.tryDemo}
+        </a>
+      </div>
+      {
+        locale !== defaultLocale && (
+          <p class="notice" data-language-notice>
+            {t.hero.languageNotice}
+          </p>
+        )
+      }
+    </div>
+    <ScreenFigure
+      locale={locale}
+      screen="mediumGame"
+      hero
+      sizes="290px"
+      class="max-w-[290px] justify-self-center max-md:w-[78%]"
+    />
+  </div>
+</div>

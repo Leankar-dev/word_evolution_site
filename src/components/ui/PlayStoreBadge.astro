@@ -1,0 +1,29 @@
+---
+import en from '@/assets/brand/google-play/enus.svg?url';
+import es from '@/assets/brand/google-play/eses.svg?url';
+import fr from '@/assets/brand/google-play/frfr.svg?url';
+import it from '@/assets/brand/google-play/itit.svg?url';
+import ptBr from '@/assets/brand/google-play/ptbr.svg?url';
+import type { Locale } from '@/i18n/config';
+import { getDictionary, playStoreUrl, type StorePlacement } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  placement: StorePlacement;
+}
+
+const { locale, placement } = Astro.props;
+const t = getDictionary(locale);
+const badges: Record<Locale, string> = { 'pt-br': ptBr, en, es, fr, it };
+---
+
+<a
+  href={playStoreUrl(locale, placement)}
+  target="_blank"
+  rel="noopener"
+  class="inline-flex justify-self-start rounded-[8px]"
+  data-play-badge={placement}
+>
+  <img src={badges[locale]} alt={t.common.badgeAlt} width="202" height="60" class="h-[60px] w-auto max-w-none" />
+  <span class="sr-only">({t.a11y.opensInNewTab})</span>
+</a>

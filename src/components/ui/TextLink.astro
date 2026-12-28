@@ -1,0 +1,22 @@
+---
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  href: string;
+  locale: Locale;
+  external?: boolean;
+}
+
+const { href, locale, external = false } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<a
+  href={href}
+  target={external ? '_blank' : undefined}
+  rel={external ? 'noopener' : undefined}
+  class="inline-flex min-h-[44px] items-center justify-self-start font-semibold text-link underline underline-offset-4 [overflow-wrap:anywhere]"
+>
+  <slot />{external && <span class="sr-only">{` (${t.a11y.opensInNewTab})`}</span>}
+</a>

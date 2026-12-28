@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import { screens, type ScreenId } from '@/config/screens';
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  screen: ScreenId;
+  sizes: string;
+  hero?: boolean;
+  class?: string;
+}
+
+const { locale, screen, sizes, hero = false, class: className } = Astro.props;
+const { alt, caption } = getDictionary(locale).gallery.screens[screen];
+---
+
+<figure class:list={['w-full', className]}>
+  <div class:list={['phone', { 'phone-cropped': hero }]}>
+    <Image
+      src={screens[screen]}
+      alt={alt}
+      width={540}
+      widths={[360, 540, 720]}
+      sizes={sizes}
+      loading={hero ? 'eager' : 'lazy'}
+      fetchpriority={hero ? 'high' : undefined}
+      class="h-auto w-full"
+    />
+  </div>
+  {!hero && <figcaption class="mt-[8px] text-[0.9375rem] text-soft">{caption}</figcaption>}
+</figure>

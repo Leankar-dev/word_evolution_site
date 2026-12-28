@@ -1,0 +1,32 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Section from '@/components/ui/Section.astro';
+import { categoryIds } from '@/config/game';
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+const icons = import.meta.glob<{ default: ImageMetadata }>('@/assets/categories/*.webp', { eager: true });
+const iconOf = (id: string) => icons[`/src/assets/categories/${id}.webp`]!.default;
+---
+
+<Section id="categories" title={t.categoryList.title} intro={t.categoryList.intro}>
+  <ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,9.5rem),1fr))] gap-[12px] rounded-card bg-paper p-[16px] md:grid-cols-5 md:gap-y-[24px] md:p-[24px]">
+    {
+      categoryIds.map((id) => (
+        <li class="flex items-center gap-[12px] font-semibold">
+          <span class="grid size-[52px] shrink-0 place-items-center rounded-control bg-tile">
+            <Image src={iconOf(id)} alt="" width={72} height={72} class="size-[36px]" />
+          </span>
+          <span class="min-w-0">{t.categories[id]}</span>
+        </li>
+      ))
+    }
+  </ul>
+</Section>

@@ -1,0 +1,28 @@
+---
+import Disclosure from '@/components/ui/Disclosure.astro';
+import Section from '@/components/ui/Section.astro';
+import TextLink from '@/components/ui/TextLink.astro';
+import type { Locale } from '@/i18n/config';
+import { getDictionary, localizedPath } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+const { free, repeat, decline, offline } = t.faq.items;
+---
+
+<Section id="faq" title={t.faq.quickTitle}>
+  <div class="grid max-w-[860px] gap-[12px]">
+    {
+      [free, repeat, decline, offline].map(({ question, answer }) => (
+        <Disclosure title={question}>
+          <p class="max-w-[65ch]">{answer}</p>
+        </Disclosure>
+      ))
+    }
+  </div>
+  <TextLink locale={locale} href={localizedPath(locale, 'faq')}>{t.faq.more}</TextLink>
+</Section>

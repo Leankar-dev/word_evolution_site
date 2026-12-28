@@ -1,0 +1,36 @@
+---
+import { format } from '@/i18n/format';
+import type { Grid } from '@/puzzle/types';
+
+interface Props {
+  grid: Grid;
+  label: string;
+  cellLabel: string;
+  describedBy: string;
+}
+
+const { grid, label, cellLabel, describedBy } = Astro.props;
+---
+
+<div class="letter-grid">
+  <svg viewBox={`0 0 ${grid.length} ${grid.length}`} aria-hidden="true" focusable="false" data-demo-marks></svg>
+  <div role="grid" aria-label={label} aria-describedby={describedBy} data-demo-grid>
+    {
+      grid.map((letters, row) => (
+        <div role="row">
+          {letters.map((letter, col) => (
+            <div
+              role="gridcell"
+              aria-label={format(cellLabel, { letter, row: row + 1, column: col + 1 })}
+              data-cell
+              data-row={row}
+              data-col={col}
+            >
+              {letter}
+            </div>
+          ))}
+        </div>
+      ))
+    }
+  </div>
+</div>

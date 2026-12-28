@@ -1,0 +1,22 @@
+---
+import Section from '@/components/ui/Section.astro';
+import TextLink from '@/components/ui/TextLink.astro';
+import { site } from '@/config/site';
+import type { Locale } from '@/i18n/config';
+import { getDictionary } from '@/i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getDictionary(locale);
+---
+
+<Section id="about" title={t.about.title}>
+  <div class="grid max-w-[60ch] gap-[16px]">
+    <p>{t.about.story}</p>
+    <p>{t.about.invite}</p>
+    <TextLink locale={locale} href={`mailto:${site.supportEmail}`}>{site.supportEmail}</TextLink>
+  </div>
+</Section>
