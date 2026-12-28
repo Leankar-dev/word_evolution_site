@@ -149,6 +149,10 @@ export const it: Dictionary = {
     title: 'L’app vista da dentro',
     region: 'Schermate dell’app, a scorrimento orizzontale',
     screens: {
+      home: {
+        caption: 'Schermata iniziale, con i tuoi progressi',
+        alt: 'Schermata iniziale con il pulsante Play, tre partite, miglior tempo di 34 secondi e 17 parole',
+      },
       newGame: {
         caption: 'Scelta del livello e della categoria',
         alt:
@@ -179,6 +183,10 @@ export const it: Dictionary = {
       lightTheme: {
         caption: 'Lo stesso gioco con il tema chiaro',
         alt: 'Partita con il tema chiaro, livello Medio, con otto delle nove parole trovate',
+      },
+      lightStatistics: {
+        caption: 'Riepilogo delle statistiche, con il tema chiaro',
+        alt: 'Schermata delle statistiche con il tema chiaro: partite completate, parole, miglior tempo e serie di vittorie',
       },
     },
   },

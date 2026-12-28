@@ -149,6 +149,10 @@ export const en: Dictionary = {
     title: 'A look inside the app',
     region: 'App screens, scrolling sideways',
     screens: {
+      home: {
+        caption: 'Home screen, with your progress',
+        alt: 'Home screen with the Play button, three games, a best time of 34 seconds and 17 words',
+      },
       newGame: {
         caption: 'Choosing the level and the category',
         alt: 'New game screen with the Easy, Medium and Hard levels and the first categories',
@@ -177,6 +181,10 @@ export const en: Dictionary = {
       lightTheme: {
         caption: 'The same game in the light theme',
         alt: 'Game in the light theme, Medium level, with eight of the nine words found',
+      },
+      lightStatistics: {
+        caption: 'Statistics summary, in the light theme',
+        alt: 'Statistics screen in the light theme with completed games, words, best time and win streak',
       },
     },
   },

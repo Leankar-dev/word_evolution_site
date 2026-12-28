@@ -155,6 +155,10 @@ export const fr: Dictionary = {
     title: 'L’application vue de l’intérieur',
     region: 'Écrans de l’application, à faire défiler horizontalement',
     screens: {
+      home: {
+        caption: 'Écran d’accueil, avec votre progression',
+        alt: 'Écran d’accueil avec le bouton Play, trois parties, un meilleur temps de 34 secondes et 17 mots',
+      },
       newGame: {
         caption: 'Choix du niveau et de la catégorie',
         alt:
@@ -185,6 +189,10 @@ export const fr: Dictionary = {
       lightTheme: {
         caption: 'Le même jeu avec le thème clair',
         alt: 'Partie avec le thème clair, niveau Moyen, avec huit des neuf mots trouvés',
+      },
+      lightStatistics: {
+        caption: 'Résumé des statistiques, avec le thème clair',
+        alt: 'Écran des statistiques avec le thème clair\u00a0: parties terminées, mots, meilleur temps et série de victoires',
       },
     },
   },

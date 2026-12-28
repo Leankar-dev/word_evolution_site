@@ -147,6 +147,10 @@ export const ptBr = {
     title: 'Veja o app por dentro',
     region: 'Telas do app, em rolagem horizontal',
     screens: {
+      home: {
+        caption: 'Tela inicial, com o seu progresso',
+        alt: 'Tela inicial com o botão Play, três jogos, melhor tempo de 34 segundos e 17 palavras',
+      },
       newGame: {
         caption: 'Escolha do nível e da categoria',
         alt: 'Tela Novo Jogo com os níveis Fácil, Médio e Difícil e as primeiras categorias',
@@ -175,6 +179,10 @@ export const ptBr = {
       lightTheme: {
         caption: 'O mesmo jogo no tema claro',
         alt: 'Partida no tema claro, nível Médio, com oito das nove palavras encontradas',
+      },
+      lightStatistics: {
+        caption: 'Resumo das estatísticas, no tema claro',
+        alt: 'Tela de estatísticas no tema claro com jogos concluídos, palavras, melhor tempo e sequência de vitórias',
       },
     },
   },

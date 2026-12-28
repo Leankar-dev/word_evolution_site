@@ -153,6 +153,10 @@ export const es: Dictionary = {
     title: 'La app por dentro',
     region: 'Pantallas de la app, con desplazamiento horizontal',
     screens: {
+      home: {
+        caption: 'Pantalla de inicio, con tu progreso',
+        alt: 'Pantalla de inicio con el botón Play, tres partidas, mejor tiempo de 34 segundos y 17 palabras',
+      },
       newGame: {
         caption: 'Elección del nivel y la categoría',
         alt:
@@ -185,6 +189,10 @@ export const es: Dictionary = {
       lightTheme: {
         caption: 'El mismo juego en el tema claro',
         alt: 'Partida en el tema claro, nivel Medio, con ocho de las nueve palabras encontradas',
+      },
+      lightStatistics: {
+        caption: 'Resumen de las estadísticas, en el tema claro',
+        alt: 'Pantalla de estadísticas en el tema claro con partidas completadas, palabras, mejor tiempo y racha de victorias',
       },
     },
   },

@@ -27,7 +27,7 @@ test('publishes only structured data that points to files that exist', async ({ 
   const json = (await page.locator('script[type="application/ld+json"]').textContent())!;
   const local = [...json.matchAll(/"(http:\/\/localhost:4321\/[^"]+\.\w+)"/g)].map((match) => match[1]!);
 
-  expect(local).toHaveLength(10);
+  expect(local).toHaveLength(12);
   for (const url of local) expect((await request.head(url)).status(), url).toBe(200);
 });
 
