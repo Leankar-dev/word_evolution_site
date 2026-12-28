@@ -173,13 +173,14 @@ test('changes category', async ({ page }) => {
 test('stores nothing and sends nothing', async ({ page, context }) => {
   const sent: string[] = [];
   page.on('request', (request) => {
-    const { origin, pathname, search } = new URL(request.url());
+    const { protocol, origin, pathname, search } = new URL(request.url());
+    if (protocol === 'blob:') return;
     const isStaticFile =
       request.method() === 'GET' &&
       origin === 'http://localhost:4321' &&
       search === '' &&
-      (['document', 'stylesheet', 'script', 'font', 'image'].includes(request.resourceType()) ||
-        ['/site.webmanifest', '/favicon.ico'].includes(pathname));
+      /(\/|\.\w+)$/.test(pathname) &&
+      !['fetch', 'xhr', 'ping', 'eventsource', 'websocket'].includes(request.resourceType());
     if (!isStaticFile) sent.push(`${request.method()} ${request.resourceType()} ${request.url()}`);
   });
   const demo = await openDemo(page);

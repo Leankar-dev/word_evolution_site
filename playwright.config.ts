@@ -1,5 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
+const journey = /journey\.spec\.ts/;
+
 export default defineConfig({
   testDir: './tests/e2e',
   fullyParallel: true,
@@ -16,5 +18,8 @@ export default defineConfig({
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
     { name: 'webkit', use: { ...devices['Desktop Safari'] } },
+    { name: 'android', testMatch: journey, use: { ...devices['Pixel 7'] } },
+    { name: 'iphone', testMatch: journey, use: { ...devices['iPhone 13'] } },
+    { name: 'tablet', testMatch: journey, use: { ...devices['iPad Mini'] } },
   ],
 });
