@@ -1,0 +1,31 @@
+---
+import PageTitle from '@/components/ui/PageTitle.astro';
+import RuleList from '@/components/ui/RuleList.astro';
+import Section from '@/components/ui/Section.astro';
+import TextLink from '@/components/ui/TextLink.astro';
+import { site } from '@/config/site';
+import type { Locale } from '@/i18n/config';
+import { getDictionary, getLocalePaths, localizedPath } from '@/i18n/utils';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export const getStaticPaths = getLocalePaths;
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getDictionary(locale);
+const mailto = `mailto:${site.supportEmail}?subject=${encodeURIComponent(t.support.subject)}`;
+---
+
+<BaseLayout locale={locale} page="support" title={t.meta.support.title} description={t.meta.support.description}>
+  <div class="container-page grid grid-cols-[minmax(0,1fr)] py-[48px] md:py-[72px]">
+    <PageTitle title={t.support.title} intro={t.support.intro}>
+      <TextLink locale={locale} href={localizedPath(locale, 'faq')}>{t.support.faqLink}</TextLink>
+    </PageTitle>
+    <Section id="include" title={t.support.includeTitle}>
+      <RuleList items={t.support.include} />
+      <div class="grid justify-items-start gap-[12px]">
+        <a href={mailto} class="button button-primary" data-support-button>{t.support.button}</a>
+        <p class="text-soft [overflow-wrap:anywhere]">{site.supportEmail}</p>
+      </div>
+    </Section>
+  </div>
+</BaseLayout>

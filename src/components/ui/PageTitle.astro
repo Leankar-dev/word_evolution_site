@@ -1,0 +1,14 @@
+---
+interface Props {
+  title: string;
+  intro?: string;
+}
+
+const { title, intro } = Astro.props;
+---
+
+<div class="grid gap-[12px]">
+  <h1 class="page-title">{title}</h1>
+  {intro && <p class="max-w-[60ch] text-soft">{intro}</p>}
+  <slot />
+</div>

@@ -5,6 +5,21 @@ export const ptBr = {
       description:
         'Caça-palavras gratuito para Android, com um tabuleiro novo a cada partida, dez categorias e três níveis. Experimente no navegador.',
     },
+    howToPlay: {
+      title: 'Como jogar: níveis, dicas e moedas · Word Evolution',
+      description:
+        'Como marcar palavras, o que muda entre Fácil, Médio e Difícil, quanto custa uma dica e como ganhar moedas, XP e títulos.',
+    },
+    faq: {
+      title: 'Perguntas frequentes · Word Evolution',
+      description:
+        'Respostas sobre instalação, níveis, dicas, idiomas, anúncios, privacidade e progresso no Word Evolution.',
+    },
+    support: {
+      title: 'Suporte · Word Evolution',
+      description:
+        'Encontrou um problema no Word Evolution? Veja o que informar e escreva para o desenvolvedor.',
+    },
   },
   a11y: {
     skipToContent: 'Pular para o conteúdo',
@@ -14,6 +29,7 @@ export const ptBr = {
     mainNav: 'Navegação principal',
     footerNav: 'Links do rodapé',
     opensInNewTab: 'abre em nova aba',
+    pageIndex: 'Nesta página',
   },
   nav: {
     play: 'Jogar',
@@ -205,33 +221,236 @@ export const ptBr = {
     invite: 'Achou um erro, tem uma ideia ou quer sugerir uma categoria? Escreva para mim.',
   },
   faq: {
+    title: 'Perguntas frequentes',
+    intro: 'Não achou a resposta?',
+    support: 'Falar com o suporte',
     quickTitle: 'Perguntas rápidas',
     more: 'Ver todas as perguntas',
-    items: {
-      free: {
-        question: 'É gratuito?',
-        answer:
-          'Sim. Não há compras no app. Quem aceita vê anúncios na tela inicial, em Estatísticas e entre partidas.',
+    groups: {
+      install: {
+        title: 'Instalação',
+        items: {
+          free: {
+            question: 'É gratuito?',
+            answer:
+              'Sim. Não há compras no app. Quem aceita vê anúncios na tela inicial, em Estatísticas e entre partidas.',
+          },
+          devices: {
+            question: 'Em quais aparelhos funciona?',
+            answer: 'Em aparelhos com Android 7.0 ou superior.',
+          },
+          iphone: {
+            question: 'Existe para iPhone?',
+            answer:
+              'Hoje, só para Android. O tabuleiro deste site funciona em qualquer navegador atual, mas é só uma demonstração.',
+          },
+          account: {
+            question: 'Precisa de cadastro?',
+            answer: 'Não. É só instalar e jogar.',
+          },
+        },
       },
-      repeat: {
-        question: 'As palavras se repetem?',
-        answer:
-          'Sim. Cada categoria tem 50 palavras por idioma, então elas voltam. O que muda é o tabuleiro, gerado na hora a cada partida.',
+      game: {
+        title: 'Jogo e níveis',
+        items: {
+          boards: {
+            question: 'Os tabuleiros se repetem?',
+            answer:
+              'Cada partida sorteia as palavras, as posições e as letras em volta. Ver o mesmo tabuleiro duas vezes é muito improvável.',
+          },
+          repeat: {
+            question: 'As palavras se repetem?',
+            answer:
+              'Sim. Cada categoria tem 50 palavras por idioma, então elas voltam. O que muda é o tabuleiro, gerado na hora a cada partida.',
+          },
+          levels: {
+            question: 'Qual a diferença entre os níveis?',
+            answer:
+              'O tamanho do tabuleiro, a quantidade de palavras, o tamanho delas e as direções. O Fácil é 10×10, o Médio é 12×12 e o Difícil é 15×15.',
+          },
+          accents: {
+            question: 'Por que as palavras aparecem sem acento?',
+            answer:
+              'Para que cada quadrado tenha uma letra simples, de A a Z. LEÃO, por exemplo, aparece como LEAO, na lista e no tabuleiro.',
+          },
+          resume: {
+            question: 'Posso parar e continuar depois?',
+            answer:
+              'Sim. A partida fica salva ao sair, e você continua pela tela inicial. Só há uma partida por vez.',
+          },
+        },
       },
-      decline: {
-        question: 'E se eu recusar os anúncios?',
-        answer:
-          'O jogo funciona do mesmo jeito, e não há anúncios. Para mudar a escolha depois, hoje é preciso limpar os dados do app, o que apaga o progresso.',
+      progress: {
+        title: 'Dicas e progresso',
+        items: {
+          hint: {
+            question: 'Como funciona a dica?',
+            answer:
+              'Ela custa {hintCost} moedas e destaca, por 2 segundos, a primeira letra da menor palavra que falta.',
+          },
+          coins: {
+            question: 'Como ganho moedas?',
+            answer:
+              'Vencendo partidas: {easyCoins} no Fácil, {mediumCoins} no Médio e {hardCoins} no Difícil. A primeira vitória do dia dá mais {firstOfDayCoins}, e vencer sem traço inválido dá mais {noInvalidCoins}.',
+          },
+          giveUp: {
+            question: 'O que acontece se eu desistir?',
+            answer:
+              'A partida conta como abandonada nas estatísticas, e a sequência atual de vitórias volta a zero. Suas moedas e seu XP não mudam.',
+          },
+        },
       },
-      offline: {
-        question: 'Funciona sem internet?',
-        answer: 'Sim, dá para jogar sem internet. Só os anúncios usam conexão.',
+      languages: {
+        title: 'Idiomas',
+        items: {
+          which: {
+            question: 'Quais idiomas o app tem?',
+            answer:
+              'Português do Brasil, inglês, espanhol, francês e italiano, nos menus e nas palavras.',
+          },
+          change: {
+            question: 'Como mudo o idioma?',
+            answer:
+              'O app abre em português. Toque no menu ☰, entre em Configurações e escolha o idioma.',
+          },
+        },
+      },
+      ads: {
+        title: 'Anúncios e privacidade',
+        items: {
+          has: {
+            question: 'Tem anúncios?',
+            answer:
+              'Só para quem aceita. São um banner na tela inicial e em Estatísticas, e um anúncio de tela cheia entre algumas partidas.',
+          },
+          decline: {
+            question: 'E se eu recusar os anúncios?',
+            answer:
+              'O jogo funciona do mesmo jeito, e não há anúncios. Para mudar a escolha depois, hoje é preciso limpar os dados do app, o que apaga o progresso.',
+          },
+          change: {
+            question: 'Como mudo minha escolha sobre anúncios?',
+            answer:
+              'Ainda não há essa opção dentro do app. É preciso limpar os dados dele nas configurações do Android, o que também apaga o progresso. Na abertura seguinte, o app pergunta de novo.',
+          },
+          offline: {
+            question: 'Funciona sem internet?',
+            answer: 'Sim, dá para jogar sem internet. Só os anúncios usam conexão.',
+          },
+          newPhone: {
+            question: 'Se eu trocar de celular, perco o progresso?',
+            answer:
+              'O progresso fica no aparelho. O backup do Android pode incluir os dados do app, mas não garantimos a recuperação.',
+          },
+        },
+      },
+      help: {
+        title: 'Suporte',
+        items: {
+          contact: {
+            question: 'Como falo com vocês?',
+            answer:
+              'Por e-mail. A página de suporte mostra o endereço e o que vale a pena informar.',
+          },
+        },
       },
     },
   },
   download: {
     title: 'Escolha uma categoria e comece',
     text: 'Gratuito, para Android 7.0 ou superior.',
+  },
+  howToPlay: {
+    title: 'Como jogar',
+    intro:
+      'Encontre as palavras da lista no meio das letras. Aqui estão as regras, os níveis e como você avança.',
+    words: {
+      title: 'Encontrar uma palavra',
+      diagram: '{word} marcada em uma linha, com uma seta em cada sentido',
+      items: [
+        'Arraste em linha reta, da primeira à última letra ou da última à primeira.',
+        'A palavra é reconhecida assim que o traço se completa.',
+        'A lista e o tabuleiro mostram as palavras sem acento.',
+        'Só vale a palavra que o app colocou no tabuleiro. Se as mesmas letras aparecerem em outro lugar por acaso, o traço não conta.',
+      ],
+    },
+    levels: {
+      title: 'Os três níveis de dificuldade',
+    },
+    hints: {
+      title: 'Pedir uma dica',
+      items: [
+        'Cada dica custa {hintCost} moedas.',
+        'Ela destaca, por 2 segundos, a primeira letra da menor palavra que falta.',
+        'Com menos de {hintCost} moedas, não dá para pedir. Na vitória, terminar sem dicas rende XP a mais.',
+      ],
+    },
+    rewards: {
+      title: 'Ganhar moedas e XP',
+      intro: 'Os valores são por vitória, e os bônus se somam.',
+      caption: 'Moedas e XP por vitória',
+      reason: 'Motivo',
+      coins: 'Moedas',
+      xp: 'XP',
+      none: 'nada',
+      victory: 'Vitória no {level}',
+      firstOfDay: 'Primeira vitória do dia',
+      noHints: 'Sem usar dica',
+      noInvalid: 'Sem traço inválido',
+      invalid:
+        'Traço inválido é o que muda de direção no meio ou passa do tamanho da maior palavra. Marcar letras erradas em linha reta e soltar não tira o bônus.',
+    },
+    titles: {
+      title: 'Os sete títulos',
+      intro:
+        'O XP aumenta o nível do jogador, e alguns níveis trazem um título novo. Os últimos são para quem joga por muito tempo.',
+      caption: 'Nível do jogador em que cada título começa',
+      name: 'Título',
+      level: 'A partir do nível',
+      items: [
+        'Iniciante',
+        'Explorador',
+        'Caçador',
+        'Especialista',
+        'Mestre',
+        'Lendário',
+        'Imortal',
+      ],
+    },
+    saving: {
+      title: 'Parar, continuar e desistir',
+      items: [
+        'Ao sair, a partida fica salva. Na tela inicial, o botão passa a continuar de onde você parou.',
+        'Só existe uma partida por vez: para começar outra, termine ou desista da atual.',
+        'Desistir pede confirmação. A partida conta como abandonada, e a sequência atual de vitórias volta a zero.',
+      ],
+    },
+    next: {
+      title: 'Agora é com você',
+      text: 'Jogue um tabuleiro do nível Fácil aqui no site ou baixe o app.',
+      demo: 'Jogar no navegador',
+    },
+  },
+  support: {
+    title: 'Suporte',
+    intro:
+      'Encontrou um problema ou tem uma sugestão? Escreva para mim. Antes, veja se a resposta já está nas perguntas frequentes.',
+    faqLink: 'Ver as perguntas frequentes',
+    includeTitle: 'O que informar',
+    include: [
+      'O modelo do aparelho e a versão do Android.',
+      'A versão do app: ela aparece no fim do menu ☰, na tela inicial.',
+      'O que você fez, o que esperava e o que aconteceu.',
+      'Uma captura de tela, se ajudar a mostrar o problema.',
+    ],
+    button: 'Escrever e-mail',
+    subject: 'Suporte do Word Evolution',
+  },
+  notFound: {
+    title: 'Página não encontrada',
+    text: 'O endereço pode ter mudado ou ter um erro de digitação.',
+    home: 'Ir para o início',
+    faq: 'Ver as perguntas frequentes',
   },
 };
 

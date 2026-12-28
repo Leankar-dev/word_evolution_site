@@ -18,6 +18,11 @@ const forbiddenPhrases = [
 export const allowedSentences = [
   'If you decline, no ads are shown.',
   'The game works the same way, and no ads are shown.',
+  'Existe para iPhone?',
+  'Is there an iPhone version?',
+  '¿Existe para iPhone?',
+  'Existe-t-elle pour iPhone ?',
+  'Esiste per iPhone?',
 ];
 
 const normalize = (text: string) => text.replace(/\s+/g, ' ').toLocaleLowerCase('pt-BR');

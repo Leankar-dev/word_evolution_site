@@ -7,6 +7,21 @@ export const fr: Dictionary = {
       description:
         'Mots mêlés gratuits pour Android\u00a0: une nouvelle grille à chaque partie, dix catégories et trois niveaux. Essayez dans votre navigateur.',
     },
+    howToPlay: {
+      title: 'Comment jouer\u00a0: niveaux et indices · Word Evolution',
+      description:
+        'Comment marquer les mots, ce qui change entre Facile, Moyen et Difficile, le prix d’un indice et comment gagner pièces, XP et titres.',
+    },
+    faq: {
+      title: 'Questions fréquentes · Word Evolution',
+      description:
+        'Réponses sur l’installation, les niveaux, les indices, les langues, les publicités, la confidentialité et la progression.',
+    },
+    support: {
+      title: 'Assistance · Word Evolution',
+      description:
+        'Un problème dans Word Evolution\u00a0? Voyez quoi préciser et écrivez au développeur.',
+    },
   },
   a11y: {
     skipToContent: 'Aller au contenu',
@@ -16,6 +31,7 @@ export const fr: Dictionary = {
     mainNav: 'Navigation principale',
     footerNav: 'Liens de pied de page',
     opensInNewTab: 'ouvre un nouvel onglet',
+    pageIndex: 'Sur cette page',
   },
   nav: {
     play: 'Jouer',
@@ -217,33 +233,236 @@ export const fr: Dictionary = {
       'Vous avez trouvé une erreur, une idée à partager ou une catégorie à suggérer\u00a0? Écrivez-moi.',
   },
   faq: {
+    title: 'Questions fréquentes',
+    intro: 'Vous n’avez pas trouvé la réponse\u00a0?',
+    support: 'Contacter l’assistance',
     quickTitle: 'Questions rapides',
     more: 'Voir toutes les questions',
-    items: {
-      free: {
-        question: 'Est-ce gratuit\u00a0?',
-        answer:
-          'Oui. Il n’y a pas d’achats intégrés. Ceux qui les acceptent voient des publicités sur l’écran d’accueil, dans les Statistiques et entre les parties.',
+    groups: {
+      install: {
+        title: 'Installation',
+        items: {
+          free: {
+            question: 'Est-ce gratuit\u00a0?',
+            answer:
+              'Oui. Il n’y a pas d’achats intégrés. Ceux qui les acceptent voient des publicités sur l’écran d’accueil, dans les Statistiques et entre les parties.',
+          },
+          devices: {
+            question: 'Sur quels appareils fonctionne-t-elle\u00a0?',
+            answer: 'Sur les appareils équipés d’Android 7.0 ou d’une version ultérieure.',
+          },
+          iphone: {
+            question: 'Existe-t-elle pour iPhone\u00a0?',
+            answer:
+              'Pour l’instant, uniquement pour Android. La grille de ce site fonctionne dans tout navigateur actuel, mais ce n’est qu’une démonstration.',
+          },
+          account: {
+            question: 'Faut-il s’inscrire\u00a0?',
+            answer: 'Non. Il suffit d’installer et de jouer.',
+          },
+        },
       },
-      repeat: {
-        question: 'Les mots se répètent-ils\u00a0?',
-        answer:
-          'Oui. Chaque catégorie compte 50 mots par langue, ils reviennent donc. Ce qui change, c’est la grille, générée sur le moment à chaque partie.',
+      game: {
+        title: 'Jeu et niveaux',
+        items: {
+          boards: {
+            question: 'Les grilles se répètent-elles\u00a0?',
+            answer:
+              'Chaque partie tire au sort les mots, leurs positions et les lettres autour. Voir deux fois la même grille est très improbable.',
+          },
+          repeat: {
+            question: 'Les mots se répètent-ils\u00a0?',
+            answer:
+              'Oui. Chaque catégorie compte 50 mots par langue, ils reviennent donc. Ce qui change, c’est la grille, générée sur le moment à chaque partie.',
+          },
+          levels: {
+            question: 'Quelle est la différence entre les niveaux\u00a0?',
+            answer:
+              'La taille de la grille, le nombre de mots, leur longueur et les directions. Facile est en 10×10, Moyen en 12×12 et Difficile en 15×15.',
+          },
+          accents: {
+            question: 'Pourquoi les mots apparaissent-ils sans accent\u00a0?',
+            answer:
+              'Pour que chaque case contienne une lettre simple, de A à Z. ZÈBRE, par exemple, apparaît comme ZEBRE, dans la liste et dans la grille.',
+          },
+          resume: {
+            question: 'Puis-je m’arrêter et continuer plus tard\u00a0?',
+            answer:
+              'Oui. La partie est enregistrée quand vous quittez, et vous continuez depuis l’écran d’accueil. Il n’y a qu’une partie à la fois.',
+          },
+        },
       },
-      decline: {
-        question: 'Et si je refuse les publicités\u00a0?',
-        answer:
-          'Le jeu fonctionne de la même façon, et il n’y a pas de publicité. Pour changer d’avis plus tard, il faut aujourd’hui effacer les données de l’application, ce qui supprime la progression.',
+      progress: {
+        title: 'Indices et progression',
+        items: {
+          hint: {
+            question: 'Comment fonctionne l’indice\u00a0?',
+            answer:
+              'Il coûte {hintCost} pièces et met en évidence, pendant 2 secondes, la première lettre du mot manquant le plus court.',
+          },
+          coins: {
+            question: 'Comment gagner des pièces\u00a0?',
+            answer:
+              'En gagnant des parties\u00a0: {easyCoins} en Facile, {mediumCoins} en Moyen et {hardCoins} en Difficile. La première victoire du jour ajoute {firstOfDayCoins}, et gagner sans tracé invalide ajoute {noInvalidCoins}.',
+          },
+          giveUp: {
+            question: 'Que se passe-t-il si j’abandonne\u00a0?',
+            answer:
+              'La partie compte comme abandonnée dans les statistiques, et la série de victoires en cours revient à zéro. Vos pièces et vos XP ne changent pas.',
+          },
+        },
       },
-      offline: {
-        question: 'Fonctionne-t-il sans internet\u00a0?',
-        answer:
-          'Oui, vous pouvez jouer sans internet. Seules les publicités utilisent une connexion.',
+      languages: {
+        title: 'Langues',
+        items: {
+          which: {
+            question: 'Quelles langues l’application propose-t-elle\u00a0?',
+            answer:
+              'Portugais du Brésil, anglais, espagnol, français et italien, dans les menus et dans les mots.',
+          },
+          change: {
+            question: 'Comment changer la langue\u00a0?',
+            answer:
+              'L’application s’ouvre en portugais. Touchez le menu ☰, ouvrez Configurações et choisissez la langue sous Idioma. La question sur les publicités peut aussi apparaître en portugais\u00a0: «\u00a0Permitir\u00a0» accepte et «\u00a0Recusar\u00a0» refuse.',
+          },
+        },
+      },
+      ads: {
+        title: 'Publicités et confidentialité',
+        items: {
+          has: {
+            question: 'Y a-t-il des publicités\u00a0?',
+            answer:
+              'Seulement pour ceux qui les acceptent\u00a0: une bannière sur l’écran d’accueil et dans les Statistiques, et une publicité plein écran entre certaines parties.',
+          },
+          decline: {
+            question: 'Et si je refuse les publicités\u00a0?',
+            answer:
+              'Le jeu fonctionne de la même façon, et il n’y a pas de publicité. Pour changer d’avis plus tard, il faut aujourd’hui effacer les données de l’application, ce qui supprime la progression.',
+          },
+          change: {
+            question: 'Comment changer mon choix sur les publicités\u00a0?',
+            answer:
+              'Cette option n’existe pas encore dans l’application. Il faut effacer ses données dans les paramètres d’Android, ce qui supprime aussi la progression. À l’ouverture suivante, l’application repose la question.',
+          },
+          offline: {
+            question: 'Fonctionne-t-il sans internet\u00a0?',
+            answer:
+              'Oui, vous pouvez jouer sans internet. Seules les publicités utilisent une connexion.',
+          },
+          newPhone: {
+            question: 'Si je change de téléphone, est-ce que je perds ma progression\u00a0?',
+            answer:
+              'La progression reste sur l’appareil. La sauvegarde d’Android peut inclure les données de l’application, mais nous ne garantissons pas leur récupération.',
+          },
+        },
+      },
+      help: {
+        title: 'Assistance',
+        items: {
+          contact: {
+            question: 'Comment vous contacter\u00a0?',
+            answer:
+              'Par e-mail. La page d’assistance indique l’adresse et ce qu’il est utile de préciser.',
+          },
+        },
       },
     },
   },
   download: {
     title: 'Choisissez une catégorie et commencez',
     text: 'Gratuit, pour Android 7.0 ou version ultérieure.',
+  },
+  howToPlay: {
+    title: 'Comment jouer',
+    intro:
+      'Trouvez les mots de la liste parmi les lettres. Voici les règles, les niveaux et votre progression.',
+    words: {
+      title: 'Trouver un mot',
+      diagram: '{word} marqué sur une ligne, avec une flèche dans chaque sens',
+      items: [
+        'Faites glisser en ligne droite, de la première lettre à la dernière ou de la dernière à la première.',
+        'Le mot est reconnu dès que le tracé est complet.',
+        'La liste et la grille montrent les mots sans accent.',
+        'Seul compte le mot placé par l’application. Si les mêmes lettres apparaissent ailleurs par hasard, le tracé est ignoré.',
+      ],
+    },
+    levels: {
+      title: 'Les trois niveaux de difficulté',
+    },
+    hints: {
+      title: 'Demander un indice',
+      items: [
+        'Chaque indice coûte {hintCost} pièces.',
+        'Il met en évidence, pendant 2 secondes, la première lettre du mot manquant le plus court.',
+        'Avec moins de {hintCost} pièces, vous ne pouvez pas en demander. Gagner sans indice rapporte des XP en plus.',
+      ],
+    },
+    rewards: {
+      title: 'Gagner des pièces et des XP',
+      intro: 'Les montants sont par victoire, et les bonus s’additionnent.',
+      caption: 'Pièces et XP par victoire',
+      reason: 'Motif',
+      coins: 'Pièces',
+      xp: 'XP',
+      none: 'rien',
+      victory: 'Victoire en {level}',
+      firstOfDay: 'Première victoire du jour',
+      noHints: 'Sans indice',
+      noInvalid: 'Sans tracé invalide',
+      invalid:
+        'Un tracé invalide change de direction en cours de route ou dépasse la longueur du mot le plus long. Marquer de mauvaises lettres en ligne droite puis relâcher ne fait pas perdre le bonus.',
+    },
+    titles: {
+      title: 'Les sept titres',
+      intro:
+        'Les XP font monter votre niveau de joueur, et certains niveaux apportent un nouveau titre. Les derniers sont pour ceux qui jouent très longtemps.',
+      caption: 'Niveau de joueur à partir duquel chaque titre commence',
+      name: 'Titre',
+      level: 'À partir du niveau',
+      items: [
+        'Débutant',
+        'Explorateur',
+        'Chasseur',
+        'Spécialiste',
+        'Maître',
+        'Légendaire',
+        'Immortel',
+      ],
+    },
+    saving: {
+      title: 'S’arrêter, continuer et abandonner',
+      items: [
+        'Quand vous quittez, la partie est enregistrée. Sur l’écran d’accueil, le bouton reprend là où vous en étiez.',
+        'Il n’y a qu’une partie à la fois\u00a0: pour en commencer une autre, terminez ou abandonnez la partie en cours.',
+        'L’abandon demande une confirmation. La partie compte comme abandonnée, et la série de victoires en cours revient à zéro.',
+      ],
+    },
+    next: {
+      title: 'À vous de jouer',
+      text: 'Jouez une grille du niveau Facile ici, sur le site, ou téléchargez l’application.',
+      demo: 'Jouer dans le navigateur',
+    },
+  },
+  support: {
+    title: 'Assistance',
+    intro:
+      'Un problème ou une suggestion\u00a0? Écrivez-moi. Avant, vérifiez si la réponse se trouve déjà dans les questions fréquentes.',
+    faqLink: 'Voir les questions fréquentes',
+    includeTitle: 'Ce qu’il faut préciser',
+    include: [
+      'Le modèle de l’appareil et la version d’Android.',
+      'La version de l’application\u00a0: elle figure en bas du menu ☰, sur l’écran d’accueil.',
+      'Ce que vous avez fait, ce que vous attendiez et ce qui s’est passé.',
+      'Une capture d’écran, si elle aide à montrer le problème.',
+    ],
+    button: 'Écrire un e-mail',
+    subject: 'Assistance Word Evolution',
+  },
+  notFound: {
+    title: 'Page introuvable',
+    text: 'L’adresse a peut-être changé ou contient une faute de frappe.',
+    home: 'Aller à l’accueil',
+    faq: 'Voir les questions fréquentes',
   },
 };

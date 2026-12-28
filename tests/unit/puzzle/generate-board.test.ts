@@ -6,18 +6,16 @@ import { problemsOf, rulesByLevel, stepOf } from './invariants';
 import { wordLists } from './word-lists';
 
 describe('generateBoard', () => {
-  it('uses every allowed direction and word count', () => {
-    levelIds.forEach((level) => {
-      const boards = Array.from({ length: 100 }, (_, seed) =>
-        generateBoard({ level, locale: 'en', words: wordLists.en.animals, seed }),
-      );
-      const steps = new Set(boards.flatMap((board) => board.words.map(stepOf)));
-      const counts = new Set(boards.map((board) => board.words.length));
-      const [min, max] = rulesByLevel[level].count;
+  it.each(levelIds)('uses every allowed direction and word count on %s', (level) => {
+    const boards = Array.from({ length: 100 }, (_, seed) =>
+      generateBoard({ level, locale: 'en', words: wordLists.en.animals, seed }),
+    );
+    const steps = new Set(boards.flatMap((board) => board.words.map(stepOf)));
+    const counts = new Set(boards.map((board) => board.words.length));
+    const [min, max] = rulesByLevel[level].count;
 
-      expect([...steps].sort()).toEqual([...rulesByLevel[level].steps].sort());
-      expect(counts.size).toBe(max - min + 1);
-    });
+    expect([...steps].sort()).toEqual([...rulesByLevel[level].steps].sort());
+    expect(counts.size).toBe(max - min + 1);
   });
 
   it('returns the same board for the same seed', () => {

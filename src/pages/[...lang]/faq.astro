@@ -1,0 +1,48 @@
+---
+import Disclosure from '@/components/ui/Disclosure.astro';
+import PageIndex from '@/components/ui/PageIndex.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+import Section from '@/components/ui/Section.astro';
+import TextLink from '@/components/ui/TextLink.astro';
+import { rewardValues } from '@/config/game';
+import type { Locale } from '@/i18n/config';
+import { format } from '@/i18n/format';
+import { getDictionary, getLocalePaths, localizedPath } from '@/i18n/utils';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export const getStaticPaths = getLocalePaths;
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getDictionary(locale);
+const groups = Object.entries(t.faq.groups).map(([id, { title, items }]) => ({
+  id,
+  title,
+  questions: Object.values(items),
+}));
+---
+
+<BaseLayout locale={locale} page="faq" title={t.meta.faq.title} description={t.meta.faq.description}>
+  <div class="container-page grid grid-cols-[minmax(0,1fr)] py-[48px] md:py-[72px]">
+    <div class="grid gap-[24px]">
+      <PageTitle title={t.faq.title} />
+      <PageIndex label={t.a11y.pageIndex} items={groups} />
+    </div>
+    {
+      groups.map(({ id, title, questions }) => (
+        <Section id={id} title={title}>
+          <div class="grid max-w-[860px] gap-[12px]">
+            {questions.map(({ question, answer }) => (
+              <Disclosure title={question}>
+                <p class="max-w-[65ch]">{format(answer, rewardValues)}</p>
+              </Disclosure>
+            ))}
+          </div>
+        </Section>
+      ))
+    }
+    <p class="flex flex-wrap items-center gap-x-[12px] pt-[48px]">
+      {t.faq.intro}
+      <TextLink locale={locale} href={localizedPath(locale, 'support')}>{t.faq.support}</TextLink>
+    </p>
+  </div>
+</BaseLayout>

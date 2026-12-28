@@ -1,0 +1,32 @@
+---
+interface Props {
+  word: string;
+  label: string;
+}
+
+const { word, label } = Astro.props;
+const letters = [...word];
+const end = 48 + letters.length * 40;
+---
+
+<svg
+  viewBox={`0 0 ${end + 48} 48`}
+  role="img"
+  aria-label={label}
+  class="h-auto w-full"
+  style={`max-width: ${(end + 48) * 1.25}px`}
+  data-word-diagram
+>
+  <g class="text-soft" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 24H10M17 18l-7 6l7 6"></path>
+    <path d={`M${end + 12} 24h26m-7 -6l7 6l-7 6`}></path>
+  </g>
+  <rect x="48" y="5" width={letters.length * 40} height="38" rx="19" class="mark-found mark-ring"></rect>
+  {
+    letters.map((letter, index) => (
+      <text x={68 + index * 40} y="32" text-anchor="middle" class="fill-on font-heading text-[22px] font-bold">
+        {letter}
+      </text>
+    ))
+  }
+</svg>

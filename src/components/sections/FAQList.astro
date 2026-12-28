@@ -11,13 +11,14 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = getDictionary(locale);
-const { free, repeat, decline, offline } = t.faq.items;
+const { install, game, ads } = t.faq.groups;
+const questions = [install.items.free, game.items.repeat, ads.items.decline, ads.items.offline];
 ---
 
 <Section id="faq" title={t.faq.quickTitle}>
   <div class="grid max-w-[860px] gap-[12px]">
     {
-      [free, repeat, decline, offline].map(({ question, answer }) => (
+      questions.map(({ question, answer }) => (
         <Disclosure title={question}>
           <p class="max-w-[65ch]">{answer}</p>
         </Disclosure>

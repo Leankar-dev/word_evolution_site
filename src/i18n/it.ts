@@ -7,6 +7,21 @@ export const it: Dictionary = {
       description:
         'Crucipuzzle gratuito per Android, con una griglia nuova a ogni partita, dieci categorie e tre livelli. Provalo nel browser.',
     },
+    howToPlay: {
+      title: 'Come si gioca: livelli, indizi, monete · Word Evolution',
+      description:
+        'Come segnare le parole, cosa cambia tra Facile, Medio e Difficile, quanto costa un indizio e come ottenere monete, XP e titoli.',
+    },
+    faq: {
+      title: 'Domande frequenti · Word Evolution',
+      description:
+        'Risposte su installazione, livelli, indizi, lingue, annunci, privacy e progressi in Word Evolution.',
+    },
+    support: {
+      title: 'Assistenza · Word Evolution',
+      description:
+        'Hai trovato un problema in Word Evolution? Scopri cosa indicare e scrivi allo sviluppatore.',
+    },
   },
   a11y: {
     skipToContent: 'Vai al contenuto',
@@ -16,6 +31,7 @@ export const it: Dictionary = {
     mainNav: 'Navigazione principale',
     footerNav: 'Link a piè di pagina',
     opensInNewTab: 'si apre in una nuova scheda',
+    pageIndex: 'In questa pagina',
   },
   nav: {
     play: 'Gioca',
@@ -210,32 +226,235 @@ export const it: Dictionary = {
     invite: 'Hai trovato un errore, hai un’idea o vuoi suggerire una categoria? Scrivimi.',
   },
   faq: {
+    title: 'Domande frequenti',
+    intro: 'Non hai trovato la risposta?',
+    support: 'Contatta l’assistenza',
     quickTitle: 'Domande rapide',
     more: 'Vedi tutte le domande',
-    items: {
-      free: {
-        question: 'È gratuito?',
-        answer:
-          'Sì. Non ci sono acquisti in-app. Chi li accetta vede annunci nella schermata iniziale, in Statistiche e tra una partita e l’altra.',
+    groups: {
+      install: {
+        title: 'Installazione',
+        items: {
+          free: {
+            question: 'È gratuito?',
+            answer:
+              'Sì. Non ci sono acquisti in-app. Chi li accetta vede annunci nella schermata iniziale, in Statistiche e tra una partita e l’altra.',
+          },
+          devices: {
+            question: 'Su quali dispositivi funziona?',
+            answer: 'Su dispositivi con Android 7.0 o versioni successive.',
+          },
+          iphone: {
+            question: 'Esiste per iPhone?',
+            answer:
+              'Per ora, solo per Android. La griglia di questo sito funziona in qualsiasi browser attuale, ma è solo una dimostrazione.',
+          },
+          account: {
+            question: 'Serve registrarsi?',
+            answer: 'No. Basta installare e giocare.',
+          },
+        },
       },
-      repeat: {
-        question: 'Le parole si ripetono?',
-        answer:
-          'Sì. Ogni categoria ha 50 parole per lingua, quindi tornano. A cambiare è la griglia, generata al momento a ogni partita.',
+      game: {
+        title: 'Gioco e livelli',
+        items: {
+          boards: {
+            question: 'Le griglie si ripetono?',
+            answer:
+              'Ogni partita sorteggia le parole, le posizioni e le lettere intorno. Vedere due volte la stessa griglia è molto improbabile.',
+          },
+          repeat: {
+            question: 'Le parole si ripetono?',
+            answer:
+              'Sì. Ogni categoria ha 50 parole per lingua, quindi tornano. A cambiare è la griglia, generata al momento a ogni partita.',
+          },
+          levels: {
+            question: 'Che differenza c’è tra i livelli?',
+            answer:
+              'La dimensione della griglia, il numero di parole, la loro lunghezza e le direzioni. Facile è 10×10, Medio è 12×12 e Difficile è 15×15.',
+          },
+          accents: {
+            question: 'Perché le parole compaiono senza accento?',
+            answer:
+              'Perché ogni casella contenga una lettera semplice, dalla A alla Z. Conta soprattutto nelle altre lingue: il portoghese LEÃO, per esempio, compare come LEAO.',
+          },
+          resume: {
+            question: 'Posso fermarmi e continuare dopo?',
+            answer:
+              'Sì. La partita viene salvata quando esci, e continui dalla schermata iniziale. C’è una sola partita alla volta.',
+          },
+        },
       },
-      decline: {
-        question: 'E se rifiuto gli annunci?',
-        answer:
-          'Il gioco funziona allo stesso modo e non ci sono annunci. Per cambiare scelta in seguito, oggi bisogna cancellare i dati dell’app, e così si perdono i progressi.',
+      progress: {
+        title: 'Indizi e progressi',
+        items: {
+          hint: {
+            question: 'Come funziona l’indizio?',
+            answer:
+              'Costa {hintCost} monete ed evidenzia, per 2 secondi, la prima lettera della parola mancante più corta.',
+          },
+          coins: {
+            question: 'Come ottengo monete?',
+            answer:
+              'Vincendo partite: {easyCoins} in Facile, {mediumCoins} in Medio e {hardCoins} in Difficile. La prima vittoria del giorno aggiunge {firstOfDayCoins}, e vincere senza tratti non validi aggiunge {noInvalidCoins}.',
+          },
+          giveUp: {
+            question: 'Cosa succede se abbandono?',
+            answer:
+              'La partita conta come abbandonata nelle statistiche, e la serie di vittorie in corso torna a zero. Le tue monete e i tuoi XP non cambiano.',
+          },
+        },
       },
-      offline: {
-        question: 'Funziona senza internet?',
-        answer: 'Sì, puoi giocare senza internet. Solo gli annunci usano la connessione.',
+      languages: {
+        title: 'Lingue',
+        items: {
+          which: {
+            question: 'Quali lingue ha l’app?',
+            answer:
+              'Portoghese brasiliano, inglese, spagnolo, francese e italiano, nei menu e nelle parole.',
+          },
+          change: {
+            question: 'Come cambio la lingua?',
+            answer:
+              'L’app si apre in portoghese. Tocca il menu ☰, apri Configurações e scegli la lingua sotto Idioma. Anche la domanda sugli annunci può comparire in portoghese: «Permitir» accetta e «Recusar» rifiuta.',
+          },
+        },
+      },
+      ads: {
+        title: 'Annunci e privacy',
+        items: {
+          has: {
+            question: 'Ci sono annunci?',
+            answer:
+              'Solo per chi li accetta: un banner nella schermata iniziale e in Statistiche, e un annuncio a schermo intero tra alcune partite.',
+          },
+          decline: {
+            question: 'E se rifiuto gli annunci?',
+            answer:
+              'Il gioco funziona allo stesso modo e non ci sono annunci. Per cambiare scelta in seguito, oggi bisogna cancellare i dati dell’app, e così si perdono i progressi.',
+          },
+          change: {
+            question: 'Come cambio la mia scelta sugli annunci?',
+            answer:
+              'Nell’app questa opzione non c’è ancora. Bisogna cancellarne i dati nelle impostazioni di Android, e così si perdono anche i progressi. Alla prossima apertura, l’app lo chiede di nuovo.',
+          },
+          offline: {
+            question: 'Funziona senza internet?',
+            answer: 'Sì, puoi giocare senza internet. Solo gli annunci usano la connessione.',
+          },
+          newPhone: {
+            question: 'Se cambio telefono, perdo i progressi?',
+            answer:
+              'I progressi restano sul dispositivo. Il backup di Android può includere i dati dell’app, ma non garantiamo il ripristino.',
+          },
+        },
+      },
+      help: {
+        title: 'Assistenza',
+        items: {
+          contact: {
+            question: 'Come posso contattarvi?',
+            answer:
+              'Via e-mail. La pagina di assistenza mostra l’indirizzo e le informazioni utili da indicare.',
+          },
+        },
       },
     },
   },
   download: {
     title: 'Scegli una categoria e inizia',
     text: 'Gratuito, per Android 7.0 o versioni successive.',
+  },
+  howToPlay: {
+    title: 'Come si gioca',
+    intro:
+      'Trova le parole della lista in mezzo alle lettere. Ecco le regole, i livelli e come si avanza.',
+    words: {
+      title: 'Trovare una parola',
+      diagram: '{word} segnata su una riga, con una freccia in ogni verso',
+      items: [
+        'Trascina in linea retta, dalla prima lettera all’ultima o dall’ultima alla prima.',
+        'La parola viene riconosciuta appena il tratto è completo.',
+        'La lista e la griglia mostrano le parole senza accento.',
+        'Vale solo la parola che l’app ha messo nella griglia. Se le stesse lettere compaiono altrove per caso, il tratto non conta.',
+      ],
+    },
+    levels: {
+      title: 'I tre livelli di difficoltà',
+    },
+    hints: {
+      title: 'Chiedere un indizio',
+      items: [
+        'Ogni indizio costa {hintCost} monete.',
+        'Evidenzia, per 2 secondi, la prima lettera della parola mancante più corta.',
+        'Con meno di {hintCost} monete non puoi chiederlo. Vincere senza indizi dà XP in più.',
+      ],
+    },
+    rewards: {
+      title: 'Ottenere monete e XP',
+      intro: 'I valori sono per vittoria, e i bonus si sommano.',
+      caption: 'Monete e XP per vittoria',
+      reason: 'Motivo',
+      coins: 'Monete',
+      xp: 'XP',
+      none: 'niente',
+      victory: 'Vittoria in {level}',
+      firstOfDay: 'Prima vittoria del giorno',
+      noHints: 'Senza usare indizi',
+      noInvalid: 'Senza tratti non validi',
+      invalid:
+        'Un tratto non valido cambia direzione a metà o supera la lunghezza della parola più lunga. Segnare lettere sbagliate in linea retta e rilasciare non toglie il bonus.',
+    },
+    titles: {
+      title: 'I sette titoli',
+      intro:
+        'Gli XP fanno salire il livello del giocatore, e alcuni livelli portano un nuovo titolo. Gli ultimi sono per chi gioca molto a lungo.',
+      caption: 'Livello del giocatore da cui parte ogni titolo',
+      name: 'Titolo',
+      level: 'Dal livello',
+      items: [
+        'Principiante',
+        'Esploratore',
+        'Cacciatore',
+        'Specialista',
+        'Maestro',
+        'Leggendario',
+        'Immortale',
+      ],
+    },
+    saving: {
+      title: 'Fermarsi, continuare e abbandonare',
+      items: [
+        'Quando esci, la partita resta salvata. Nella schermata iniziale, il pulsante riprende da dove eri rimasto.',
+        'C’è una sola partita alla volta: per iniziarne un’altra, finisci o abbandona quella in corso.',
+        'Per abbandonare serve una conferma. La partita conta come abbandonata, e la serie di vittorie in corso torna a zero.',
+      ],
+    },
+    next: {
+      title: 'Ora tocca a te',
+      text: 'Gioca una griglia del livello Facile qui sul sito o scarica l’app.',
+      demo: 'Gioca nel browser',
+    },
+  },
+  support: {
+    title: 'Assistenza',
+    intro:
+      'Hai trovato un problema o hai un suggerimento? Scrivimi. Prima, controlla se la risposta è già tra le domande frequenti.',
+    faqLink: 'Vedi le domande frequenti',
+    includeTitle: 'Cosa indicare',
+    include: [
+      'Il modello del dispositivo e la versione di Android.',
+      'La versione dell’app: si trova in fondo al menu ☰, nella schermata iniziale.',
+      'Cosa hai fatto, cosa ti aspettavi e cosa è successo.',
+      'Uno screenshot, se aiuta a mostrare il problema.',
+    ],
+    button: 'Scrivi un’e-mail',
+    subject: 'Assistenza Word Evolution',
+  },
+  notFound: {
+    title: 'Pagina non trovata',
+    text: 'L’indirizzo potrebbe essere cambiato o contenere un errore di battitura.',
+    home: 'Vai alla pagina iniziale',
+    faq: 'Vedi le domande frequenti',
   },
 };

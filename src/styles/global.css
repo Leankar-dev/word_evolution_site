@@ -112,6 +112,42 @@
     }
   }
 
+  .page-title {
+    font-size: clamp(2.125rem, 6vw, 3.25rem);
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .data-table :is(th, td) {
+    padding: 12px 0 12px 12px;
+    border-bottom: 1px solid var(--color-line);
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .data-table :is(th, td):first-child {
+    padding-left: 0;
+    text-align: left;
+  }
+
+  .data-table thead th {
+    color: var(--color-soft);
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .data-table tbody th {
+    font-weight: 400;
+  }
+
+  .data-table td {
+    font-weight: 700;
+  }
+
   .band {
     --color-focus: var(--color-band-focus);
 

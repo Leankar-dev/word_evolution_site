@@ -1,0 +1,11 @@
+---
+interface Props {
+  items: readonly string[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="grid max-w-[65ch] list-disc gap-[8px] pl-[24px] marker:text-soft">
+  {items.map((item) => <li>{item}</li>)}
+</ul>

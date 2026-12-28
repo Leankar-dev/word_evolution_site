@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { findForbidden } from '../forbidden';
+import { pageText } from './page-text';
 
 const versions = [
   { path: '/', badge: 'Disponível no Google Play' },
@@ -53,14 +54,7 @@ for (const { path, badge } of versions) {
 
     test('makes no forbidden claim and leaves no template mark', async ({ page }) => {
       await page.goto(path);
-      const text = await page.evaluate(() => {
-        const copy = document.body.cloneNode(true) as HTMLElement;
-        copy.querySelectorAll('script, style').forEach((element) => element.remove());
-        const labels = [...copy.querySelectorAll('[alt], [aria-label]')].map(
-          (element) => element.getAttribute('alt') ?? element.getAttribute('aria-label'),
-        );
-        return [copy.textContent, ...labels].join('\n');
-      });
+      const text = await pageText(page);
 
       expect(findForbidden(text)).toEqual([]);
       expect(text).not.toMatch(/\{\w+\}|undefined|NaN/);

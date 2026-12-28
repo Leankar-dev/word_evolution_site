@@ -7,6 +7,21 @@ export const en: Dictionary = {
       description:
         'Free word search for Android with a new board every game, ten categories and three difficulty levels. Try it in your browser.',
     },
+    howToPlay: {
+      title: 'How to play: levels, hints and coins · Word Evolution',
+      description:
+        'How to mark words, what changes between Easy, Medium and Hard, what a hint costs, and how to earn coins, XP and titles.',
+    },
+    faq: {
+      title: 'Frequently asked questions · Word Evolution',
+      description:
+        'Answers about installing, levels, hints, languages, ads, privacy and progress in Word Evolution.',
+    },
+    support: {
+      title: 'Support · Word Evolution',
+      description:
+        'Found a problem in Word Evolution? See what to include and write to the developer.',
+    },
   },
   a11y: {
     skipToContent: 'Skip to content',
@@ -16,6 +31,7 @@ export const en: Dictionary = {
     mainNav: 'Main navigation',
     footerNav: 'Footer links',
     opensInNewTab: 'opens in a new tab',
+    pageIndex: 'On this page',
   },
   nav: {
     play: 'Play',
@@ -208,32 +224,234 @@ export const en: Dictionary = {
     invite: 'Found a bug, have an idea or want to suggest a category? Write to me.',
   },
   faq: {
+    title: 'Frequently asked questions',
+    intro: 'Didn’t find the answer?',
+    support: 'Contact support',
     quickTitle: 'Quick questions',
     more: 'See all questions',
-    items: {
-      free: {
-        question: 'Is it free?',
-        answer:
-          'Yes. There are no in-app purchases. Those who accept see ads on the home screen, in Statistics and between games.',
+    groups: {
+      install: {
+        title: 'Installing',
+        items: {
+          free: {
+            question: 'Is it free?',
+            answer:
+              'Yes. There are no in-app purchases. Those who accept see ads on the home screen, in Statistics and between games.',
+          },
+          devices: {
+            question: 'Which devices does it work on?',
+            answer: 'Devices with Android 7.0 or later.',
+          },
+          iphone: {
+            question: 'Is there an iPhone version?',
+            answer:
+              'For now, Android only. The board on this site works in any current browser, but it is just a demo.',
+          },
+          account: {
+            question: 'Do I need to sign up?',
+            answer: 'No. Just install and play.',
+          },
+        },
       },
-      repeat: {
-        question: 'Do words repeat?',
-        answer:
-          'Yes. Each category has 50 words per language, so they come back. What changes is the board, generated on the spot for every game.',
+      game: {
+        title: 'Game and levels',
+        items: {
+          boards: {
+            question: 'Do boards repeat?',
+            answer:
+              'Every game draws the words, their positions and the letters around them. Seeing the same board twice is very unlikely.',
+          },
+          repeat: {
+            question: 'Do words repeat?',
+            answer:
+              'Yes. Each category has 50 words per language, so they come back. What changes is the board, generated on the spot for every game.',
+          },
+          levels: {
+            question: 'What is the difference between the levels?',
+            answer:
+              'The size of the board, the number of words, their length and the directions. Easy is 10×10, Medium is 12×12 and Hard is 15×15.',
+          },
+          accents: {
+            question: 'Why do words appear without accents?',
+            answer:
+              'So that each square holds a plain letter from A to Z. This matters in the other languages: the Portuguese LEÃO, for example, appears as LEAO.',
+          },
+          resume: {
+            question: 'Can I stop and continue later?',
+            answer:
+              'Yes. The game is saved when you leave, and you continue from the home screen. There is only one game at a time.',
+          },
+        },
       },
-      decline: {
-        question: 'What if I decline ads?',
-        answer:
-          'The game works the same way, and no ads are shown. To change your choice later, you currently have to clear the app data, which erases your progress.',
+      progress: {
+        title: 'Hints and progress',
+        items: {
+          hint: {
+            question: 'How does the hint work?',
+            answer:
+              'It costs {hintCost} coins and highlights, for 2 seconds, the first letter of the shortest missing word.',
+          },
+          coins: {
+            question: 'How do I earn coins?',
+            answer:
+              'By winning games: {easyCoins} on Easy, {mediumCoins} on Medium and {hardCoins} on Hard. The first win of the day adds {firstOfDayCoins}, and winning with no invalid stroke adds {noInvalidCoins}.',
+          },
+          giveUp: {
+            question: 'What happens if I give up?',
+            answer:
+              'The game counts as abandoned in the statistics, and your current winning streak goes back to zero. Your coins and XP don’t change.',
+          },
+        },
       },
-      offline: {
-        question: 'Does it work without internet?',
-        answer: 'Yes, you can play without internet. Only ads use a connection.',
+      languages: {
+        title: 'Languages',
+        items: {
+          which: {
+            question: 'Which languages does the app have?',
+            answer:
+              'Brazilian Portuguese, English, Spanish, French and Italian, in the menus and in the words.',
+          },
+          change: {
+            question: 'How do I change the language?',
+            answer:
+              'The app opens in Portuguese. Tap the ☰ menu, open Configurações and pick a language under Idioma. The question about ads may also appear in Portuguese: “Permitir” accepts and “Recusar” declines.',
+          },
+        },
+      },
+      ads: {
+        title: 'Ads and privacy',
+        items: {
+          has: {
+            question: 'Does it have ads?',
+            answer:
+              'Only for those who accept them: a banner on the home screen and in Statistics, and a full-screen ad between some games.',
+          },
+          decline: {
+            question: 'What if I decline ads?',
+            answer:
+              'The game works the same way, and no ads are shown. To change your choice later, you currently have to clear the app data, which erases your progress.',
+          },
+          change: {
+            question: 'How do I change my choice about ads?',
+            answer:
+              'There is no such option inside the app yet. You have to clear its data in the Android settings, which also erases your progress. The next time it opens, the app asks again.',
+          },
+          offline: {
+            question: 'Does it work without internet?',
+            answer: 'Yes, you can play without internet. Only ads use a connection.',
+          },
+          newPhone: {
+            question: 'Will I lose my progress if I change phones?',
+            answer:
+              'Your progress stays on the device. The Android backup may include the app data, but we can’t guarantee it will be restored.',
+          },
+        },
+      },
+      help: {
+        title: 'Support',
+        items: {
+          contact: {
+            question: 'How do I contact you?',
+            answer: 'By email. The support page shows the address and what is worth including.',
+          },
+        },
       },
     },
   },
   download: {
     title: 'Pick a category and start',
     text: 'Free, for Android 7.0 or later.',
+  },
+  howToPlay: {
+    title: 'How to play',
+    intro:
+      'Find the listed words among the letters. Here are the rules, the levels and how you move forward.',
+    words: {
+      title: 'Finding a word',
+      diagram: '{word} marked in a row, with an arrow in each direction',
+      items: [
+        'Drag in a straight line, from the first letter to the last or from the last to the first.',
+        'The word is recognised as soon as the stroke is complete.',
+        'The list and the board show words without accents.',
+        'Only the word the app placed on the board counts. If the same letters happen to appear elsewhere, the stroke is ignored.',
+      ],
+    },
+    levels: {
+      title: 'The three difficulty levels',
+    },
+    hints: {
+      title: 'Asking for a hint',
+      items: [
+        'Each hint costs {hintCost} coins.',
+        'It highlights, for 2 seconds, the first letter of the shortest missing word.',
+        'With fewer than {hintCost} coins, you can’t ask for one. Winning without hints earns extra XP.',
+      ],
+    },
+    rewards: {
+      title: 'Earning coins and XP',
+      intro: 'Amounts are per win, and bonuses add up.',
+      caption: 'Coins and XP per win',
+      reason: 'Reason',
+      coins: 'Coins',
+      xp: 'XP',
+      none: 'none',
+      victory: 'Win on {level}',
+      firstOfDay: 'First win of the day',
+      noHints: 'No hints used',
+      noInvalid: 'No invalid stroke',
+      invalid:
+        'An invalid stroke is one that changes direction midway or runs longer than the longest word. Marking wrong letters in a straight line and letting go doesn’t cost you the bonus.',
+    },
+    titles: {
+      title: 'The seven titles',
+      intro:
+        'XP raises your player level, and some levels bring a new title. The last ones are for people who play for a very long time.',
+      caption: 'Player level at which each title starts',
+      name: 'Title',
+      level: 'From level',
+      items: [
+        'Beginner',
+        'Explorer',
+        'Hunter',
+        'Specialist',
+        'Master',
+        'Legendary',
+        'Immortal',
+      ],
+    },
+    saving: {
+      title: 'Stopping, continuing and giving up',
+      items: [
+        'When you leave, the game is saved. On the home screen, the button then picks up where you left off.',
+        'There is only one game at a time: to start another, finish the current one or give up.',
+        'Giving up asks for confirmation. The game counts as abandoned, and your current winning streak goes back to zero.',
+      ],
+    },
+    next: {
+      title: 'Your turn',
+      text: 'Play an Easy board here on the site, or download the app.',
+      demo: 'Play in the browser',
+    },
+  },
+  support: {
+    title: 'Support',
+    intro:
+      'Found a problem or have a suggestion? Write to me. First, check whether the answer is already in the frequently asked questions.',
+    faqLink: 'See the frequently asked questions',
+    includeTitle: 'What to include',
+    include: [
+      'The device model and the Android version.',
+      'The app version: it is at the bottom of the ☰ menu, on the home screen.',
+      'What you did, what you expected and what happened.',
+      'A screenshot, if it helps show the problem.',
+    ],
+    button: 'Write an email',
+    subject: 'Word Evolution support',
+  },
+  notFound: {
+    title: 'Page not found',
+    text: 'The address may have changed or contain a typo.',
+    home: 'Go to the home page',
+    faq: 'See the frequently asked questions',
   },
 };

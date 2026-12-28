@@ -171,10 +171,17 @@ test('changes category', async ({ page }) => {
 });
 
 test('stores nothing and sends nothing', async ({ page, context }) => {
+  const sent: string[] = [];
+  page.on('request', (request) => {
+    const { origin, search } = new URL(request.url());
+    const isStaticFile =
+      request.method() === 'GET' &&
+      origin === 'http://localhost:4321' &&
+      search === '' &&
+      ['document', 'stylesheet', 'script', 'font', 'image'].includes(request.resourceType());
+    if (!isStaticFile) sent.push(`${request.method()} ${request.resourceType()} ${request.url()}`);
+  });
   const demo = await openDemo(page);
-  await page.waitForLoadState('networkidle');
-  const requests: string[] = [];
-  page.on('request', (request) => requests.push(request.url()));
 
   const [word] = (await readWords(demo)) as [PlacedWord];
   await drag(page, demo, word.start, word.end);
@@ -182,7 +189,7 @@ test('stores nothing and sends nothing', async ({ page, context }) => {
   await demo.locator('[data-demo-new]').first().click();
   await demo.getByRole('button', { name: 'Dica' }).click();
 
-  expect(requests).toEqual([]);
+  expect(sent).toEqual([]);
   expect(await page.evaluate(() => localStorage.length + sessionStorage.length)).toBe(0);
   expect(await context.cookies()).toEqual([]);
 });

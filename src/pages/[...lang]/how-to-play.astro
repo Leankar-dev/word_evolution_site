@@ -1,0 +1,116 @@
+---
+import LevelList from '@/components/ui/LevelList.astro';
+import PageIndex from '@/components/ui/PageIndex.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+import PlayStoreBadge from '@/components/ui/PlayStoreBadge.astro';
+import RuleList from '@/components/ui/RuleList.astro';
+import Section from '@/components/ui/Section.astro';
+import WordDiagram from '@/components/ui/WordDiagram.astro';
+import { rewardValues, titleLevels, victoryRewards } from '@/config/game';
+import type { Locale } from '@/i18n/config';
+import { format } from '@/i18n/format';
+import { getDictionary, getLocalePaths, localizedPath } from '@/i18n/utils';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { levelIds } from '@/puzzle/types';
+
+export const getStaticPaths = getLocalePaths;
+
+const { locale } = Astro.props as { locale: Locale };
+const t = getDictionary(locale);
+const { words, levels, hints, rewards, titles, saving, next } = t.howToPlay;
+const { words: wordLists } = await import(`../../puzzle/words/${locale}.ts`);
+const word: string = wordLists.animals[0];
+const { coins, xp } = victoryRewards;
+const rewardRows: { reason: string; coins?: number; xp?: number }[] = [
+  ...levelIds.map((id) => ({
+    reason: format(rewards.victory, { level: t.levels[id].name }),
+    coins: coins[id],
+    xp: xp[id],
+  })),
+  { reason: rewards.firstOfDay, coins: coins.firstOfDay },
+  { reason: rewards.noHints, xp: xp.noHints },
+  { reason: rewards.noInvalid, coins: coins.noInvalidSelection, xp: xp.noInvalidSelection },
+];
+const index = Object.entries({ words, levels, hints, rewards, titles, saving }).map(([id, { title }]) => ({ id, title }));
+---
+
+<BaseLayout locale={locale} page="how-to-play" title={t.meta.howToPlay.title} description={t.meta.howToPlay.description}>
+  <div class="container-page grid grid-cols-[minmax(0,1fr)] py-[48px] md:py-[72px]">
+    <div class="grid gap-[24px]">
+      <PageTitle title={t.howToPlay.title} intro={t.howToPlay.intro} />
+      <PageIndex label={t.a11y.pageIndex} items={index} />
+    </div>
+    <Section id="words" title={words.title}>
+      <WordDiagram word={word} label={format(words.diagram, { word })} />
+      <RuleList items={words.items} />
+    </Section>
+    <Section id="levels" title={levels.title} intro={t.levels.intro}>
+      <LevelList locale={locale} />
+    </Section>
+    <Section id="hints" title={hints.title}>
+      <RuleList items={hints.items.map((item) => format(item, rewardValues))} />
+    </Section>
+    <Section id="rewards" title={rewards.title} intro={rewards.intro}>
+      <table class="data-table max-w-[640px]">
+        <caption class="sr-only">{rewards.caption}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{rewards.reason}</th>
+            <th scope="col">{rewards.coins}</th>
+            <th scope="col">{rewards.xp}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rewardRows.map((row) => (
+              <tr>
+                <th scope="row">{row.reason}</th>
+                {[row.coins, row.xp].map((value) => (
+                  <td>
+                    {value ?? (
+                      <>
+                        <span aria-hidden="true">–</span>
+                        <span class="sr-only">{rewards.none}</span>
+                      </>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+      <p class="max-w-[65ch]">{rewards.invalid}</p>
+    </Section>
+    <Section id="titles" title={titles.title} intro={titles.intro}>
+      <table class="data-table max-w-[480px]">
+        <caption class="sr-only">{titles.caption}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{titles.name}</th>
+            <th scope="col">{titles.level}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            titles.items.map((title, position) => (
+              <tr>
+                <th scope="row">{title}</th>
+                <td>{titleLevels[position]}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </Section>
+    <Section id="saving" title={saving.title}>
+      <RuleList items={saving.items} />
+    </Section>
+    <Section id="next" title={next.title} intro={next.text}>
+      <div class="flex flex-wrap items-center gap-[16px]">
+        <a href={localizedPath(locale, 'home', 'play')} class="button button-primary">{next.demo}</a>
+        <PlayStoreBadge locale={locale} placement="final" />
+      </div>
+    </Section>
+  </div>
+</BaseLayout>
