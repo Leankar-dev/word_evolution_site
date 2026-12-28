@@ -230,7 +230,7 @@ export const fr: Dictionary = {
     story:
       'Je suis Leankar.dev, développeur mobile. Je crée des applications Android avec Flutter et je les publie sur Google Play. Avec Word Evolution, l’idée est d’ouvrir, de choisir un thème et de commencer à chercher.',
     invite:
-      'Vous avez trouvé une erreur, une idée à partager ou une catégorie à suggérer\u00a0? Écrivez-moi.',
+      'Vous avez trouvé une erreur, vous avez une idée ou vous voulez suggérer une catégorie\u00a0? Écrivez-moi.',
   },
   faq: {
     title: 'Questions fréquentes',
@@ -346,7 +346,7 @@ export const fr: Dictionary = {
               'Cette option n’existe pas encore dans l’application. Il faut effacer ses données dans les paramètres d’Android, ce qui supprime aussi la progression. À l’ouverture suivante, l’application repose la question.',
           },
           offline: {
-            question: 'Fonctionne-t-il sans internet\u00a0?',
+            question: 'Fonctionne-t-elle sans internet\u00a0?',
             answer:
               'Oui, vous pouvez jouer sans internet. Seules les publicités utilisent une connexion.',
           },

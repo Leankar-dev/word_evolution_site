@@ -2,6 +2,7 @@
 import '@fontsource/atkinson-hyperlegible-next/latin-700.css';
 import headingFont from '@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff2?url';
 import '@/styles/global.css';
+import type { LanguageLinks } from '@/lib/seo';
 import { themeInitScript } from '@/lib/theme';
 import { themeCss, themes } from '@/styles/tokens';
 
@@ -9,9 +10,10 @@ interface Props {
   title: string;
   description?: string;
   noindex?: boolean;
+  links?: LanguageLinks;
 }
 
-const { title, description, noindex = false } = Astro.props;
+const { title, description, noindex = false, links } = Astro.props;
 ---
 
 <meta charset="utf-8" />
@@ -19,6 +21,8 @@ const { title, description, noindex = false } = Astro.props;
 <title>{title}</title>
 {description && <meta name="description" content={description} />}
 {noindex && <meta name="robots" content="noindex" />}
+{links && <link rel="canonical" href={links.canonical} />}
+{links?.alternates.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
 <meta name="theme-color" content={themes.light.paper} media="(prefers-color-scheme: light)" data-scheme="light" />
 <meta name="theme-color" content={themes.dark.paper} media="(prefers-color-scheme: dark)" data-scheme="dark" />
 <style is:inline set:html={themeCss()}></style>

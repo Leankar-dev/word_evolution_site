@@ -196,7 +196,7 @@ export const es: Dictionary = {
     note:
       'El vídeo está en portugués, con música y efectos, sin narración. Estos son sus textos y escenas, traducidos:',
     lines: [
-      '0:00 · «¿Ya jugaste la misma sopa de letras dos veces? Aquí, cada partida es un tablero nuevo». Se alternan tres tableros distintos.',
+      '0:00 · «¿Has jugado dos veces a la misma sopa de letras? Aquí, cada partida es un tablero nuevo». Se alternan tres tableros distintos.',
       '0:04 · «Un tablero nuevo en cada partida. Tableros generados al momento». Aparecen el logo y la pantalla de inicio.',
       '0:10 · «3 niveles de dificultad: Fácil 10×10, Medio 12×12, Difícil 15×15. 10 categorías para elegir».',
       '0:18 · «En cada partida, un tablero nuevo. Generado al momento, desde cero». Empieza una partida en Medio.',
@@ -359,7 +359,7 @@ export const es: Dictionary = {
         title: 'Soporte',
         items: {
           contact: {
-            question: '¿Cómo los contacto?',
+            question: '¿Cómo contacto con el soporte?',
             answer:
               'Por correo. La página de soporte muestra la dirección y qué datos conviene incluir.',
           },

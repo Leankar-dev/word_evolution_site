@@ -4,6 +4,7 @@ import Head from '@/components/layout/Head.astro';
 import Header from '@/components/layout/Header.astro';
 import { localeMeta, type Locale } from '@/i18n/config';
 import { getDictionary, type Page } from '@/i18n/utils';
+import { languageLinks } from '@/lib/seo';
 
 interface Props {
   locale: Locale;
@@ -19,7 +20,7 @@ const t = getDictionary(locale);
 <!doctype html>
 <html lang={localeMeta[locale].lang}>
   <head>
-    <Head title={title} description={description} />
+    <Head title={title} description={description} links={languageLinks(locale, page, Astro.site!)} />
   </head>
   <body class="flex min-h-dvh flex-col">
     <a

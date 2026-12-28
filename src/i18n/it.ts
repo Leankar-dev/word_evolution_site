@@ -141,7 +141,7 @@ export const it: Dictionary = {
   privacy: {
     title: 'Nessuna registrazione, e sugli annunci decidi tu',
     device: 'I tuoi progressi restano sul dispositivo; il backup di Android può includerli.',
-    ads: 'L’app chiede degli annunci alla prima apertura. Se rifiuti, non ci sono annunci.',
+    ads: 'Alla prima apertura, l’app chiede se accetti gli annunci. Se rifiuti, non ci sono annunci.',
     internet: 'Il gioco funziona senza internet; solo gli annunci usano la connessione.',
     link: 'Leggi l’informativa sulla privacy',
   },
