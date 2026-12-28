@@ -155,16 +155,6 @@
     color: var(--color-inverse);
   }
 
-  .notice {
-    max-width: 60ch;
-    padding: 12px 16px;
-    border: 1.5px solid var(--color-line-strong);
-    border-radius: var(--radius-control);
-    background: var(--color-tile);
-    color: var(--color-on-tile);
-    font-size: 0.9375rem;
-  }
-
   .phone {
     overflow: hidden;
     border: 8px solid var(--color-phone);
