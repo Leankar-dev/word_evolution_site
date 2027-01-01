@@ -18,10 +18,10 @@ describe.each(locales)('word lists in %s', (locale) => {
     expect(origin).toContain(`| \`${locale}\` | \`${checksum}\` |`);
   });
 
-  it.each(demoCategories)('has 50 distinct unaccented words in %s', (category) => {
+  it.each(demoCategories)('has 100 distinct unaccented words in %s', (category) => {
     const words = wordLists[locale][category];
 
-    expect(new Set(words).size).toBe(50);
+    expect(new Set(words).size).toBe(100);
     expect(words.filter((word) => !/^[A-Z]{3,}$/.test(word))).toEqual([]);
   });
 

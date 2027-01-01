@@ -33,12 +33,6 @@ for (const { path, badge } of versions) {
       await expect(page.locator('#levels li')).toHaveCount(3);
     });
 
-    test('warns that the app opens in Portuguese only outside pt-BR', async ({ page }) => {
-      await page.goto(path);
-
-      await expect(page.locator('[data-language-notice]')).toHaveCount(path === '/' ? 0 : 1);
-    });
-
     test('offers the video with a transcript and no autoplay', async ({ page, request }) => {
       await page.goto(path);
       const video = page.locator('#video video');
@@ -46,6 +40,8 @@ for (const { path, badge } of versions) {
       await expect(video).toHaveAttribute('controls');
       await expect(video).toHaveAttribute('playsinline');
       await expect(video).not.toHaveAttribute('autoplay');
+      await expect(page.locator('#video a[target="_blank"]')).toHaveAttribute('href', 'https://youtu.be/SXVWTWwbxHg');
+      await expect(page.locator('#video iframe')).toHaveCount(0);
       await expect(page.locator('[data-transcript] li')).toHaveCount(12);
       for (const file of [await video.getAttribute('poster'), await video.locator('source').getAttribute('src')]) {
         expect((await request.head(file!)).status(), file!).toBe(200);

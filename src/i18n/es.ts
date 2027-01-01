@@ -63,7 +63,6 @@ export const es: Dictionary = {
     title: 'Sopa de letras con un tablero nuevo en cada partida',
     lead: 'Elige entre diez categorías y tres niveles. Si te atascas, pide una pista.',
     tryDemo: 'Jugar aquí mismo',
-    languageNotice: 'La app se abre en portugués. Para cambiarlo: menú ☰ > Configurações > Idioma.',
   },
   categories: {
     animals: 'Animales',
@@ -129,7 +128,7 @@ export const es: Dictionary = {
   categoryList: {
     title: 'Diez categorías para elegir',
     intro:
-      'Cada una tiene 50 palabras por idioma. Pueden volver en otra partida, siempre en un tablero nuevo.',
+      'Cada una tiene 100 palabras por idioma. Pueden volver en otra partida, siempre en un tablero nuevo.',
   },
   progress: {
     title: 'Cada victoria cuenta',
@@ -155,7 +154,7 @@ export const es: Dictionary = {
     screens: {
       home: {
         caption: 'Pantalla de inicio, con tu progreso',
-        alt: 'Pantalla de inicio con el botón Play, tres partidas, mejor tiempo de 34 segundos y 17 palabras',
+        alt: 'Pantalla de inicio con el botón Play, siete partidas, mejor tiempo de 40 segundos y 43 palabras',
       },
       newGame: {
         caption: 'Elección del nivel y la categoría',
@@ -170,16 +169,16 @@ export const es: Dictionary = {
       mediumGame: {
         caption: 'Partida en el nivel Medio',
         alt:
-          'Partida en el nivel Medio, categoría Deportes, con cuatro de las nueve palabras encontradas',
+          'Partida en el nivel Medio, categoría Naturaleza, con cinco de las nueve palabras encontradas',
       },
       easyGame: {
         caption: 'Partida en el nivel Fácil',
         alt:
-          'Partida en el nivel Fácil, categoría Objetos, con cinco de las seis palabras encontradas',
+          'Partida en el nivel Fácil, categoría Objetos, con cuatro de las cinco palabras encontradas',
       },
       victory: {
         caption: 'Resultado de una victoria',
-        alt: 'Aviso de victoria con 1759 puntos, 90 XP y 90 monedas',
+        alt: 'Aviso de victoria con 1690 puntos, 90 XP, 40 monedas y subida de nivel',
       },
       statistics: {
         caption: 'Estadísticas por categoría y por nivel',
@@ -188,7 +187,7 @@ export const es: Dictionary = {
       },
       lightTheme: {
         caption: 'El mismo juego en el tema claro',
-        alt: 'Partida en el tema claro, nivel Medio, con ocho de las nueve palabras encontradas',
+        alt: 'Partida en el tema claro, nivel Medio, con seis de las nueve palabras encontradas',
       },
       lightStatistics: {
         caption: 'Resumen de las estadísticas, en el tema claro',
@@ -198,24 +197,25 @@ export const es: Dictionary = {
   },
   video: {
     title: 'El juego en movimiento',
-    name: 'Vídeo de presentación de Word Evolution, de 1 minuto y 10 segundos',
+    name: 'Vídeo de presentación de Word Evolution, de 57 segundos',
     download: 'Descargar el vídeo',
+    youtube: 'Ver en YouTube',
     transcript: 'Transcripción del vídeo',
     note:
       'El vídeo está en portugués, con música y efectos, sin narración. Estos son sus textos y escenas, traducidos:',
     lines: [
-      '0:00 · «¿Has jugado dos veces a la misma sopa de letras? Aquí, cada partida es un tablero nuevo». Se alternan tres tableros distintos.',
-      '0:04 · «Un tablero nuevo en cada partida. Tableros generados al momento». Aparecen el logo y la pantalla de inicio.',
-      '0:10 · «3 niveles de dificultad: Fácil 10×10, Medio 12×12, Difícil 15×15. 10 categorías para elegir».',
-      '0:18 · «En cada partida, un tablero nuevo. Generado al momento, desde cero». Empieza una partida en Medio.',
-      '0:21 · «Arrastra y encuentra. Desliza el dedo sobre las letras».',
-      '0:26 · «¿Te atascaste? Usa una pista. Cada pista cuesta 30 monedas».',
-      '0:31 · «Palabra por palabra, hasta la victoria».',
-      '0:38 · «Hasta 15×15. Para verdaderos maestros. 11–15 palabras por tablero». Una partida en Difícil, acelerada.',
-      '0:46 · «¡Victoria! +170 XP, +65 monedas. Juega, avanza y gana monedas».',
-      '0:50 · «Sigue tu evolución. Nivel y monedas, estadísticas por categoría, mejor tiempo y racha de victorias».',
-      '0:56 · «5 idiomas. Elige el tuyo». El idioma de la app cambia en la pantalla de configuración.',
-      '1:00 · «Descárgala gratis en Google Play. Sitio oficial: leankar.dev». Un código QR lleva a la página de la app.',
+      '0:00 · «¿La encuentras en 3 segundos? CANARIO». Una cuenta atrás de 3 a 1 corre junto a un tablero. «¡La encontraste!». La palabra estaba en diagonal.',
+      '0:05 · «Word Evolution. La sopa de letras para Android». La imagen se aleja y muestra el mismo tablero dentro de la app.',
+      '0:08 · «Un tablero nuevo en cada partida». Pasan siete partidas distintas.',
+      '0:12 · «En horizontal. En vertical. En diagonal. Hasta al revés». Se encuentra una palabra en cada dirección.',
+      '0:18 · «10×10, Fácil. 12×12, Medio. 15×15, Difícil. 8 direcciones. Hasta 15 palabras». Una partida en Difícil, acelerada.',
+      '0:24 · «¿Te atascaste? Pide una pista. Muestra dónde empieza la palabra». Tocar la bombilla cuesta 30 monedas y resalta una letra.',
+      '0:28 · «+170 XP, +65 monedas. ¡Subiste de nivel!». La pantalla de victoria aparece con confeti.',
+      '0:32 · «10 categorías. 100 palabras en cada una». Aparecen los iconos de las categorías y la pantalla de nueva partida.',
+      '0:36 · «5 idiomas. En los menús y en las palabras». El juego aparece en inglés, español, francés, italiano y portugués.',
+      '0:41 · «Claro. Oscuro». La misma partida en los dos temas.',
+      '0:44 · «Sin registro. Funciona sin internet. Ahora te toca a ti».',
+      '0:48 · «Descárgala gratis. Disponible en Google Play. Sitio oficial: https://leankar.dev». Un código QR lleva a la página de la app.',
     ],
   },
   requirements: {
@@ -280,7 +280,7 @@ export const es: Dictionary = {
           repeat: {
             question: '¿Se repiten las palabras?',
             answer:
-              'Sí. Cada categoría tiene 50 palabras por idioma, así que vuelven. Lo que cambia es el tablero, generado al momento en cada partida.',
+              'Sí. Cada categoría tiene 100 palabras por idioma, así que vuelven. Lo que cambia es el tablero, generado al momento en cada partida.',
           },
           levels: {
             question: '¿Qué diferencia hay entre los niveles?',
@@ -295,7 +295,7 @@ export const es: Dictionary = {
           resume: {
             question: '¿Puedo parar y continuar después?',
             answer:
-              'Sí. La partida se guarda al salir, y continúas desde la pantalla de inicio. Solo hay una partida a la vez.',
+              'Sí. La partida se guarda con cada palabra encontrada y al salir, y continúas desde la pantalla de inicio. Solo hay una partida a la vez.',
           },
         },
       },
@@ -330,7 +330,7 @@ export const es: Dictionary = {
           change: {
             question: '¿Cómo cambio el idioma?',
             answer:
-              'La app se abre en portugués. Toca el menú ☰, entra en Configurações y elige el idioma en Idioma. La pregunta sobre anuncios también puede aparecer en portugués: «Permitir» acepta y «Recusar» rechaza.',
+              'La primera vez que se abre, la app usa el idioma del teléfono si es uno de los cinco; si no, se abre en inglés. Para cambiarlo, toca el menú ☰, entra en Configuración y elige el idioma.',
           },
         },
       },
@@ -345,12 +345,12 @@ export const es: Dictionary = {
           decline: {
             question: '¿Y si rechazo los anuncios?',
             answer:
-              'El juego funciona igual, y no hay anuncios. Para cambiar tu elección después, hoy hay que borrar los datos de la app, lo que elimina el progreso.',
+              'El juego funciona igual, y no hay anuncios. Puedes cambiar tu elección después, en Configuración > Anuncios.',
           },
           change: {
             question: '¿Cómo cambio mi elección sobre los anuncios?',
             answer:
-              'Todavía no hay esa opción dentro de la app. Hay que borrar sus datos en los ajustes de Android, lo que también elimina el progreso. La próxima vez que se abra, la app vuelve a preguntar.',
+              'En el menú ☰, entra en Configuración > Anuncios y activa o desactiva «Permitir anuncios». Al desactivarlo, los anuncios desaparecen al momento y el progreso se conserva. Si no ves la opción, actualiza la app.',
           },
           offline: {
             question: '¿Funciona sin internet?',

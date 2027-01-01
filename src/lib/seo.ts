@@ -72,6 +72,7 @@ function videoObject(locale: Locale, origin: string | URL) {
     description: `${hero.title}. ${hero.lead}`,
     thumbnailUrl: absolute(site.video.poster, origin),
     contentUrl: absolute(site.video.source, origin),
+    sameAs: site.video.youtubeUrl,
     uploadDate: site.video.uploadDate,
     duration: site.video.duration,
     inLanguage: localeMeta[defaultLocale].lang,

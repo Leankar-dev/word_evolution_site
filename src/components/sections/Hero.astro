@@ -1,7 +1,7 @@
 ---
 import PlayStoreBadge from '@/components/ui/PlayStoreBadge.astro';
 import ScreenFigure from '@/components/ui/ScreenFigure.astro';
-import { defaultLocale, type Locale } from '@/i18n/config';
+import type { Locale } from '@/i18n/config';
 import { getDictionary } from '@/i18n/utils';
 
 interface Props {
@@ -25,13 +25,6 @@ const t = getDictionary(locale);
           {t.hero.tryDemo}
         </a>
       </div>
-      {
-        locale !== defaultLocale && (
-          <p class="max-w-[48ch] text-[0.9375rem]" data-language-notice>
-            {t.hero.languageNotice}
-          </p>
-        )
-      }
     </div>
     <ScreenFigure
       locale={locale}

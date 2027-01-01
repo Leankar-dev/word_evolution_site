@@ -63,7 +63,6 @@ export const it: Dictionary = {
     title: 'Crucipuzzle con una griglia nuova a ogni partita',
     lead: 'Scegli tra dieci categorie e tre livelli. Se ti blocchi, chiedi un indizio.',
     tryDemo: 'Gioca qui',
-    languageNotice: 'L’app si apre in portoghese. Per cambiare: menu ☰ > Configurações > Idioma.',
   },
   categories: {
     animals: 'Animali',
@@ -127,7 +126,7 @@ export const it: Dictionary = {
   categoryList: {
     title: 'Dieci categorie tra cui scegliere',
     intro:
-      'Ognuna ha 50 parole per lingua. Possono tornare in un’altra partita, sempre su una griglia nuova.',
+      'Ognuna ha 100 parole per lingua. Possono tornare in un’altra partita, sempre su una griglia nuova.',
   },
   progress: {
     title: 'Ogni vittoria conta',
@@ -151,7 +150,7 @@ export const it: Dictionary = {
     screens: {
       home: {
         caption: 'Schermata iniziale, con i tuoi progressi',
-        alt: 'Schermata iniziale con il pulsante Play, tre partite, miglior tempo di 34 secondi e 17 parole',
+        alt: 'Schermata iniziale con il pulsante Play, sette partite, miglior tempo di 40 secondi e 43 parole',
       },
       newGame: {
         caption: 'Scelta del livello e della categoria',
@@ -165,15 +164,15 @@ export const it: Dictionary = {
       },
       mediumGame: {
         caption: 'Partita al livello Medio',
-        alt: 'Partita al livello Medio, categoria Sport, con quattro delle nove parole trovate',
+        alt: 'Partita al livello Medio, categoria Natura, con cinque delle nove parole trovate',
       },
       easyGame: {
         caption: 'Partita al livello Facile',
-        alt: 'Partita al livello Facile, categoria Oggetti, con cinque delle sei parole trovate',
+        alt: 'Partita al livello Facile, categoria Oggetti, con quattro delle cinque parole trovate',
       },
       victory: {
         caption: 'Il risultato di una vittoria',
-        alt: 'Messaggio di vittoria con 1759 punti, 90 XP e 90 monete',
+        alt: 'Messaggio di vittoria con 1690 punti, 90 XP, 40 monete e un livello in più',
       },
       statistics: {
         caption: 'Statistiche per categoria e per livello',
@@ -182,7 +181,7 @@ export const it: Dictionary = {
       },
       lightTheme: {
         caption: 'Lo stesso gioco con il tema chiaro',
-        alt: 'Partita con il tema chiaro, livello Medio, con otto delle nove parole trovate',
+        alt: 'Partita con il tema chiaro, livello Medio, con sei delle nove parole trovate',
       },
       lightStatistics: {
         caption: 'Riepilogo delle statistiche, con il tema chiaro',
@@ -192,24 +191,25 @@ export const it: Dictionary = {
   },
   video: {
     title: 'Il gioco in movimento',
-    name: 'Video di presentazione di Word Evolution, di 1 minuto e 10 secondi',
+    name: 'Video di presentazione di Word Evolution, di 57 secondi',
     download: 'Scarica il video',
+    youtube: 'Guarda su YouTube',
     transcript: 'Trascrizione del video',
     note:
       'Il video è in portoghese, con musica ed effetti, senza narrazione. Questi sono i testi e le scene, tradotti:',
     lines: [
-      '0:00 · «Hai mai giocato due volte allo stesso crucipuzzle? Qui ogni partita è una griglia nuova.» Tre griglie diverse si alternano.',
-      '0:04 · «Una griglia nuova a ogni partita. Griglie generate al momento.» Compaiono il logo e la schermata iniziale.',
-      '0:10 · «3 livelli di difficoltà: Facile 10×10, Medio 12×12, Difficile 15×15. 10 categorie tra cui scegliere.»',
-      '0:18 · «A ogni partita, una griglia nuova. Generata al momento, da zero.» Inizia una partita al livello Medio.',
-      '0:21 · «Trascina e trova. Fai scorrere il dito sulle lettere.»',
-      '0:26 · «Bloccato? Usa un indizio. Ogni indizio costa 30 monete.»',
-      '0:31 · «Parola per parola, fino alla vittoria.»',
-      '0:38 · «Fino a 15×15. Per veri maestri. 11–15 parole per griglia.» Una partita al livello Difficile, accelerata.',
-      '0:46 · «Vittoria! +170 XP, +65 monete. Gioca, migliora e guadagna monete.»',
-      '0:50 · «Segui i tuoi progressi. Livello e monete, statistiche per categoria, miglior tempo e serie di vittorie.»',
-      '0:56 · «5 lingue. Scegli la tua.» La lingua dell’app cambia nella schermata delle impostazioni.',
-      '1:00 · «Scarica gratis da Google Play. Sito ufficiale: leankar.dev.» Un codice QR porta alla pagina dell’app.',
+      '0:00 · «La trovi in 3 secondi? CANARIO.» Un conto alla rovescia da 3 a 1 scorre accanto a una griglia. «Trovata!» La parola, «canarino» in portoghese, era in diagonale.',
+      '0:05 · «Word Evolution. Il crucipuzzle per Android.» L’immagine si allontana e mostra la stessa griglia dentro l’app.',
+      '0:08 · «Una griglia nuova a ogni partita.» Scorrono sette partite diverse.',
+      '0:12 · «In orizzontale. In verticale. In diagonale. Persino al contrario.» Si trova una parola in ogni direzione.',
+      '0:18 · «10×10, Facile. 12×12, Medio. 15×15, Difficile. 8 direzioni. Fino a 15 parole.» Una partita al livello Difficile, accelerata.',
+      '0:24 · «Bloccato? Chiedi un indizio. Mostra dove inizia la parola.» Toccare la lampadina costa 30 monete ed evidenzia una lettera.',
+      '0:28 · «+170 XP, +65 monete. Sei salito di livello!» La schermata di vittoria appare con i coriandoli.',
+      '0:32 · «10 categorie. 100 parole in ognuna.» Compaiono le icone delle categorie e la schermata di nuova partita.',
+      '0:36 · «5 lingue. Nei menu e nelle parole.» Il gioco appare in inglese, spagnolo, francese, italiano e portoghese.',
+      '0:41 · «Chiaro. Scuro.» La stessa partita nei due temi.',
+      '0:44 · «Senza registrazione. Funziona senza internet. Ora tocca a te.»',
+      '0:48 · «Scarica gratis. Disponibile su Google Play. Sito ufficiale: https://leankar.dev.» Un codice QR porta alla pagina dell’app.',
     ],
   },
   requirements: {
@@ -274,7 +274,7 @@ export const it: Dictionary = {
           repeat: {
             question: 'Le parole si ripetono?',
             answer:
-              'Sì. Ogni categoria ha 50 parole per lingua, quindi tornano. A cambiare è la griglia, generata al momento a ogni partita.',
+              'Sì. Ogni categoria ha 100 parole per lingua, quindi tornano. A cambiare è la griglia, generata al momento a ogni partita.',
           },
           levels: {
             question: 'Che differenza c’è tra i livelli?',
@@ -289,7 +289,7 @@ export const it: Dictionary = {
           resume: {
             question: 'Posso fermarmi e continuare dopo?',
             answer:
-              'Sì. La partita viene salvata quando esci, e continui dalla schermata iniziale. C’è una sola partita alla volta.',
+              'Sì. La partita viene salvata a ogni parola trovata e quando esci, e continui dalla schermata iniziale. C’è una sola partita alla volta.',
           },
         },
       },
@@ -324,7 +324,7 @@ export const it: Dictionary = {
           change: {
             question: 'Come cambio la lingua?',
             answer:
-              'L’app si apre in portoghese. Tocca il menu ☰, apri Configurações e scegli la lingua sotto Idioma. Anche la domanda sugli annunci può comparire in portoghese: «Permitir» accetta e «Recusar» rifiuta.',
+              'Alla prima apertura, l’app usa la lingua del telefono se è una delle cinque; altrimenti si apre in inglese. Per cambiarla, tocca il menu ☰, apri Impostazioni e scegli la lingua.',
           },
         },
       },
@@ -339,12 +339,12 @@ export const it: Dictionary = {
           decline: {
             question: 'E se rifiuto gli annunci?',
             answer:
-              'Il gioco funziona allo stesso modo e non ci sono annunci. Per cambiare scelta in seguito, oggi bisogna cancellare i dati dell’app, e così si perdono i progressi.',
+              'Il gioco funziona allo stesso modo e non ci sono annunci. Puoi cambiare scelta in seguito, in Impostazioni > Annunci.',
           },
           change: {
             question: 'Come cambio la mia scelta sugli annunci?',
             answer:
-              'Nell’app questa opzione non c’è ancora. Bisogna cancellarne i dati nelle impostazioni di Android, e così si perdono anche i progressi. Alla prossima apertura, l’app lo chiede di nuovo.',
+              'Nel menu ☰, apri Impostazioni > Annunci e attiva o disattiva «Consenti annunci». Se lo disattivi, gli annunci spariscono subito e i progressi restano. Se l’opzione non compare, aggiorna l’app.',
           },
           offline: {
             question: 'Funziona senza internet?',

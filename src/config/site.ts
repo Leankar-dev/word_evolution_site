@@ -11,8 +11,9 @@ export const site = {
   video: {
     source: '/video/word-evolution.mp4',
     poster: '/video/word-evolution-poster.jpg',
-    uploadDate: '2026-12-28',
-    duration: 'PT1M10S',
+    youtubeUrl: 'https://youtu.be/SXVWTWwbxHg',
+    uploadDate: '2026-12-31',
+    duration: 'PT57S',
   },
 } as const;
 

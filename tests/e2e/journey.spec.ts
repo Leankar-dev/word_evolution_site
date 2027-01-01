@@ -20,9 +20,9 @@ test('plays, reads the rules, looks for help and changes language', async ({ pag
   await press(page.getByRole('link', { name: 'Jogar aqui mesmo' }));
   await expect(page).toHaveURL('/#play');
   await expect(page.locator('[data-demo][data-ready]')).toBeVisible();
-  await press(cell(page, 9, 2));
+  await press(cell(page, 9, 3));
   await press(cell(page, 9, 9));
-  await expect(page.locator('[data-word="PAPAGAIO"][data-found]')).toBeVisible();
+  await expect(page.locator('[data-word="MORCEGO"][data-found]')).toBeVisible();
   await press(page.locator('[data-demo-new]').first());
   await expect(page.locator('[data-word][data-found]')).toHaveCount(0);
   expect(await overflow(page)).toBe(0);

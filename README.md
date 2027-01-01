@@ -76,7 +76,7 @@ O workflow não usa segredos. Sem `SITE_URL`, só os testes rodam.
 
 ## Paridade com o app
 
-O site descreve o app: níveis, recompensas, palavras, telas, vídeo e textos. A cada versão nova do app, confira antes de publicar. Última conferência: 2026-12-28, app 1.1.0+5, política de 23 de dezembro de 2026.
+O site descreve o app: níveis, recompensas, palavras, telas, vídeo e textos. A cada versão nova do app, confira antes de publicar. Última conferência: 2026-12-31, app 1.2.0+6, política de 31 de dezembro de 2026.
 
 | O que conferir | No app | No site |
 |---|---|---|
@@ -89,7 +89,7 @@ O site descreve o app: níveis, recompensas, palavras, telas, vídeo e textos. A
 | Anúncios e consentimento | `lib/features/monetization/`, `settings_form.dart` | privacidade, FAQ e requisitos em `src/i18n/` |
 | Política de privacidade | data e âncoras da página publicada | `privacyAnchors` em `src/config/site.ts`, privacidade e FAQ |
 | Android mínimo e permissões | build de release | `minimumAndroid` em `src/config/site.ts` e FAQ |
-| Idiomas, idioma inicial e nomes de menu | arquivos `.arb` | `src/i18n/`, inclusive o aviso de que o app abre em português |
+| Idiomas, idioma inicial e nomes de menu | arquivos `.arb` | `src/i18n/` |
 | Capturas | telas que mudaram | `src/assets/screens/`, `src/config/screens.ts`, `src/assets/ORIGIN.md`, legendas e textos alternativos |
 | Vídeo | gravação nova | `public/video/`, `video` em `src/config/site.ts` e transcrição |
 | Frases proibidas | recursos novos, compras ou outras plataformas | `tests/forbidden.ts` |
@@ -98,7 +98,7 @@ Regras que não mudam sem conferir o app:
 
 - Nada de "sem anúncios", "100% offline", "não coleta dados" ou "nunca se repete".
 - Só a plataforma publicada é citada, sem "em breve".
-- Enquanto o app não tiver a opção de mudar a escolha sobre anúncios, o site e a política dizem que é preciso limpar os dados do app. Quando a opção existir, ajuste os dois.
+- A escolha sobre anúncios muda em Configurações > Anúncios, desde a versão 1.2.0.
 
 Depois de ajustar:
 

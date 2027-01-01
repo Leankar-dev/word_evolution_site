@@ -42,7 +42,7 @@ describe.each(locales)('texts of %s', (locale) => {
     for (const { size } of Object.values(levels)) {
       expect(faq.groups.game.items.levels.answer).toContain(`${size}×${size}`);
     }
-    expect(faq.groups.game.items.repeat.answer).toContain('50');
-    for (const [id, list] of Object.entries(words)) expect(list, id).toHaveLength(50);
+    expect(faq.groups.game.items.repeat.answer).toContain('100');
+    for (const [id, list] of Object.entries(words)) expect(list, id).toHaveLength(100);
   });
 });

@@ -63,7 +63,6 @@ export const en: Dictionary = {
     title: 'Word search with a new board every game',
     lead: 'Choose from ten categories and three levels. If you get stuck, ask for a hint.',
     tryDemo: 'Play right here',
-    languageNotice: 'The app opens in Portuguese. To change the language: menu ☰ > Configurações > Idioma.',
   },
   categories: {
     animals: 'Animals',
@@ -127,7 +126,7 @@ export const en: Dictionary = {
   categoryList: {
     title: 'Ten categories to choose from',
     intro:
-      'Each one has 50 words per language. They can come back in another game, always on a new board.',
+      'Each one has 100 words per language. They can come back in another game, always on a new board.',
   },
   progress: {
     title: 'Every win counts',
@@ -151,7 +150,7 @@ export const en: Dictionary = {
     screens: {
       home: {
         caption: 'Home screen, with your progress',
-        alt: 'Home screen with the Play button, three games, a best time of 34 seconds and 17 words',
+        alt: 'Home screen with the Play button, seven games, a best time of 40 seconds and 43 words',
       },
       newGame: {
         caption: 'Choosing the level and the category',
@@ -164,15 +163,15 @@ export const en: Dictionary = {
       },
       mediumGame: {
         caption: 'A game on Medium',
-        alt: 'Game on the Medium level, Sports category, with four of the nine words found',
+        alt: 'Game on the Medium level, Nature category, with five of the nine words found',
       },
       easyGame: {
         caption: 'A game on Easy',
-        alt: 'Game on the Easy level, Objects category, with five of the six words found',
+        alt: 'Game on the Easy level, Objects category, with four of the five words found',
       },
       victory: {
         caption: 'The result of a win',
-        alt: 'Victory message with 1759 points, 90 XP and 90 coins',
+        alt: 'Victory message with 1690 points, 90 XP, 40 coins and a level up',
       },
       statistics: {
         caption: 'Statistics by category and by level',
@@ -180,7 +179,7 @@ export const en: Dictionary = {
       },
       lightTheme: {
         caption: 'The same game in the light theme',
-        alt: 'Game in the light theme, Medium level, with eight of the nine words found',
+        alt: 'Game in the light theme, Medium level, with six of the nine words found',
       },
       lightStatistics: {
         caption: 'Statistics summary, in the light theme',
@@ -190,24 +189,25 @@ export const en: Dictionary = {
   },
   video: {
     title: 'The game in motion',
-    name: 'Word Evolution introduction video, 1 minute and 10 seconds long',
+    name: 'Word Evolution introduction video, 57 seconds long',
     download: 'Download the video',
+    youtube: 'Watch on YouTube',
     transcript: 'Video transcript',
     note:
       'The video is in Portuguese, with music and sound effects and no narration. These are its texts and scenes, translated:',
     lines: [
-      '0:00 · “Have you ever played the same word search twice? Here, every game is a new board.” Three different boards alternate.',
-      '0:04 · “A new board every game. Boards generated on the spot.” The logo and the home screen appear.',
-      '0:10 · “3 difficulty levels: Easy 10×10, Medium 12×12, Hard 15×15. 10 categories to choose from.”',
-      '0:18 · “Every game, a new board. Generated on the spot, from scratch.” A game on Medium begins.',
-      '0:21 · “Drag and find. Slide your finger over the letters.”',
-      '0:26 · “Stuck? Use a hint. Each hint costs 30 coins.”',
-      '0:31 · “Word by word, all the way to victory.”',
-      '0:38 · “Up to 15×15. For true masters. 11–15 words per board.” A game on Hard, sped up.',
-      '0:46 · “Victory! +170 XP, +65 coins. Play, level up and earn coins.”',
-      '0:50 · “Follow your progress. Level and coins, statistics by category, best time and winning streak.”',
-      '0:56 · “5 languages. Choose yours.” The app language changes on the settings screen.',
-      '1:00 · “Download free on Google Play. Official site: leankar.dev.” A QR code leads to the app page.',
+      '0:00 · “Can you find it in 3 seconds? CANARIO.” A countdown from 3 to 1 runs next to a board. “Found it!” The word, Portuguese for canary, was on the diagonal.',
+      '0:05 · “Word Evolution. The word search for Android.” The picture pulls back to show the same board inside the app.',
+      '0:08 · “A new board every game.” Seven different games go by.',
+      '0:12 · “Horizontally. Vertically. Diagonally. Even backwards.” One word is found in each direction.',
+      '0:18 · “10×10, Easy. 12×12, Medium. 15×15, Hard. 8 directions. Up to 15 words.” A game on Hard, sped up.',
+      '0:24 · “Stuck? Ask for a hint. It shows where the word starts.” Tapping the light bulb costs 30 coins and highlights a letter.',
+      '0:28 · “+170 XP, +65 coins. Level up!” The victory screen appears with confetti.',
+      '0:32 · “10 categories. 100 words in each.” The category icons and the new game screen appear.',
+      '0:36 · “5 languages. In the menus and in the words.” The game appears in English, Spanish, French, Italian and Portuguese.',
+      '0:41 · “Light. Dark.” The same game in both themes.',
+      '0:44 · “No sign-up. Works without internet. Now it’s your turn.”',
+      '0:48 · “Download free. Get it on Google Play. Official site: https://leankar.dev.” A QR code leads to the app page.',
     ],
   },
   requirements: {
@@ -272,7 +272,7 @@ export const en: Dictionary = {
           repeat: {
             question: 'Do words repeat?',
             answer:
-              'Yes. Each category has 50 words per language, so they come back. What changes is the board, generated on the spot for every game.',
+              'Yes. Each category has 100 words per language, so they come back. What changes is the board, generated on the spot for every game.',
           },
           levels: {
             question: 'What is the difference between the levels?',
@@ -287,7 +287,7 @@ export const en: Dictionary = {
           resume: {
             question: 'Can I stop and continue later?',
             answer:
-              'Yes. The game is saved when you leave, and you continue from the home screen. There is only one game at a time.',
+              'Yes. The game is saved after every word you find and when you leave, and you continue from the home screen. There is only one game at a time.',
           },
         },
       },
@@ -322,7 +322,7 @@ export const en: Dictionary = {
           change: {
             question: 'How do I change the language?',
             answer:
-              'The app opens in Portuguese. Tap the ☰ menu, open Configurações and pick a language under Idioma. The question about ads may also appear in Portuguese: “Permitir” accepts and “Recusar” declines.',
+              'The first time it opens, the app uses your phone’s language if it is one of the five; otherwise it opens in English. To change it, tap the ☰ menu, open Settings and pick a language.',
           },
         },
       },
@@ -337,12 +337,12 @@ export const en: Dictionary = {
           decline: {
             question: 'What if I decline ads?',
             answer:
-              'The game works the same way, and no ads are shown. To change your choice later, you currently have to clear the app data, which erases your progress.',
+              'The game works the same way, and no ads are shown. You can change your choice later in Settings > Ads.',
           },
           change: {
             question: 'How do I change my choice about ads?',
             answer:
-              'There is no such option inside the app yet. You have to clear its data in the Android settings, which also erases your progress. The next time it opens, the app asks again.',
+              'In the ☰ menu, open Settings > Ads and turn “Allow ads” on or off. When you turn it off, ads disappear right away and your progress is kept. If you don’t see the option, update the app.',
           },
           offline: {
             question: 'Does it work without internet?',

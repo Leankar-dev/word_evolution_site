@@ -51,7 +51,7 @@ describe('structured data', () => {
     expect(structuredData('en', 'home', origin)).toMatchObject({
       '@graph': [
         { '@type': 'MobileApplication', operatingSystem: 'Android', offers: { price: '0' } },
-        { '@type': 'VideoObject', duration: 'PT1M10S', thumbnailUrl: `${origin}/video/word-evolution-poster.jpg` },
+        { '@type': 'VideoObject', duration: 'PT57S', sameAs: 'https://youtu.be/SXVWTWwbxHg', thumbnailUrl: `${origin}/video/word-evolution-poster.jpg` },
       ],
     });
   });

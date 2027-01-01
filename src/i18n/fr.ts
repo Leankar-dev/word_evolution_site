@@ -64,8 +64,6 @@ export const fr: Dictionary = {
     lead:
       'Choisissez parmi dix catégories et trois niveaux. Si vous êtes bloqué, demandez un indice.',
     tryDemo: 'Jouer ici même',
-    languageNotice:
-      'L’application s’ouvre en portugais. Pour changer\u00a0: menu ☰ > Configurações > Idioma.',
   },
   categories: {
     animals: 'Animaux',
@@ -131,7 +129,7 @@ export const fr: Dictionary = {
   categoryList: {
     title: 'Dix catégories au choix',
     intro:
-      'Chacune compte 50 mots par langue. Ils peuvent revenir dans une autre partie, toujours sur une nouvelle grille.',
+      'Chacune compte 100 mots par langue. Ils peuvent revenir dans une autre partie, toujours sur une nouvelle grille.',
   },
   progress: {
     title: 'Chaque victoire compte',
@@ -157,7 +155,7 @@ export const fr: Dictionary = {
     screens: {
       home: {
         caption: 'Écran d’accueil, avec votre progression',
-        alt: 'Écran d’accueil avec le bouton Play, trois parties, un meilleur temps de 34 secondes et 17 mots',
+        alt: 'Écran d’accueil avec le bouton Play, sept parties, un meilleur temps de 40 secondes et 43 mots',
       },
       newGame: {
         caption: 'Choix du niveau et de la catégorie',
@@ -171,15 +169,15 @@ export const fr: Dictionary = {
       },
       mediumGame: {
         caption: 'Partie au niveau Moyen',
-        alt: 'Partie au niveau Moyen, catégorie Sports, avec quatre des neuf mots trouvés',
+        alt: 'Partie au niveau Moyen, catégorie Nature, avec cinq des neuf mots trouvés',
       },
       easyGame: {
         caption: 'Partie au niveau Facile',
-        alt: 'Partie au niveau Facile, catégorie Objets, avec cinq des six mots trouvés',
+        alt: 'Partie au niveau Facile, catégorie Objets, avec quatre des cinq mots trouvés',
       },
       victory: {
         caption: 'Résultat d’une victoire',
-        alt: 'Message de victoire avec 1759 points, 90 XP et 90 pièces',
+        alt: 'Message de victoire avec 1690 points, 90 XP, 40 pièces et un niveau gagné',
       },
       statistics: {
         caption: 'Statistiques par catégorie et par niveau',
@@ -188,7 +186,7 @@ export const fr: Dictionary = {
       },
       lightTheme: {
         caption: 'Le même jeu avec le thème clair',
-        alt: 'Partie avec le thème clair, niveau Moyen, avec huit des neuf mots trouvés',
+        alt: 'Partie avec le thème clair, niveau Moyen, avec six des neuf mots trouvés',
       },
       lightStatistics: {
         caption: 'Résumé des statistiques, avec le thème clair',
@@ -198,24 +196,25 @@ export const fr: Dictionary = {
   },
   video: {
     title: 'Le jeu en mouvement',
-    name: 'Vidéo de présentation de Word Evolution, d’une durée de 1 minute et 10 secondes',
+    name: 'Vidéo de présentation de Word Evolution, d’une durée de 57 secondes',
     download: 'Télécharger la vidéo',
+    youtube: 'Voir sur YouTube',
     transcript: 'Transcription de la vidéo',
     note:
       'La vidéo est en portugais, avec musique et effets, sans voix off. Voici ses textes et ses scènes, traduits\u00a0:',
     lines: [
-      '0:00 · «\u00a0Avez-vous déjà joué deux fois aux mêmes mots mêlés\u00a0? Ici, chaque partie est une nouvelle grille.\u00a0» Trois grilles différentes alternent.',
-      '0:04 · «\u00a0Une nouvelle grille à chaque partie. Des grilles générées sur le moment.\u00a0» Le logo et l’écran d’accueil apparaissent.',
-      '0:10 · «\u00a03 niveaux de difficulté\u00a0: Facile 10×10, Moyen 12×12, Difficile 15×15. 10 catégories au choix.\u00a0»',
-      '0:18 · «\u00a0À chaque partie, une nouvelle grille. Générée sur le moment, à partir de zéro.\u00a0» Une partie au niveau Moyen commence.',
-      '0:21 · «\u00a0Faites glisser et trouvez. Passez le doigt sur les lettres.\u00a0»',
-      '0:26 · «\u00a0Bloqué\u00a0? Utilisez un indice. Chaque indice coûte 30 pièces.\u00a0»',
-      '0:31 · «\u00a0Mot après mot, jusqu’à la victoire.\u00a0»',
-      '0:38 · «\u00a0Jusqu’à 15×15. Pour les vrais maîtres. 11–15 mots par grille.\u00a0» Une partie au niveau Difficile, en accéléré.',
-      '0:46 · «\u00a0Victoire\u00a0! +170 XP, +65 pièces. Jouez, progressez et gagnez des pièces.\u00a0»',
-      '0:50 · «\u00a0Suivez votre évolution. Niveau et pièces, statistiques par catégorie, meilleur temps et série de victoires.\u00a0»',
-      '0:56 · «\u00a05 langues. Choisissez la vôtre.\u00a0» La langue de l’application change dans l’écran des paramètres.',
-      '1:00 · «\u00a0Téléchargez gratuitement sur Google Play. Site officiel\u00a0: leankar.dev.\u00a0» Un QR code mène à la page de l’application.',
+      '0:00 · «\u00a0Le trouvez-vous en 3 secondes\u00a0? CANARIO.\u00a0» Un compte à rebours de 3 à 1 défile à côté d’une grille. «\u00a0Trouvé\u00a0!\u00a0» Le mot, «\u00a0canari\u00a0» en portugais, était en diagonale.',
+      '0:05 · «\u00a0Word Evolution. Les mots mêlés pour Android.\u00a0» L’image recule et montre la même grille dans l’application.',
+      '0:08 · «\u00a0Une nouvelle grille à chaque partie.\u00a0» Sept parties différentes défilent.',
+      '0:12 · «\u00a0À l’horizontale. À la verticale. En diagonale. Même à l’envers.\u00a0» Un mot est trouvé dans chaque direction.',
+      '0:18 · «\u00a010×10, Facile. 12×12, Moyen. 15×15, Difficile. 8 directions. Jusqu’à 15 mots.\u00a0» Une partie au niveau Difficile, en accéléré.',
+      '0:24 · «\u00a0Bloqué\u00a0? Demandez un indice. Il montre où commence le mot.\u00a0» Toucher l’ampoule coûte 30 pièces et met une lettre en évidence.',
+      '0:28 · «\u00a0+170 XP, +65 pièces. Niveau supérieur\u00a0!\u00a0» L’écran de victoire apparaît avec des confettis.',
+      '0:32 · «\u00a010 catégories. 100 mots dans chacune.\u00a0» Les icônes des catégories et l’écran de nouvelle partie apparaissent.',
+      '0:36 · «\u00a05 langues. Dans les menus et dans les mots.\u00a0» Le jeu apparaît en anglais, espagnol, français, italien et portugais.',
+      '0:41 · «\u00a0Clair. Sombre.\u00a0» La même partie dans les deux thèmes.',
+      '0:44 · «\u00a0Sans inscription. Fonctionne sans internet. À vous de jouer.\u00a0»',
+      '0:48 · «\u00a0Téléchargez gratuitement. Disponible sur Google Play. Site officiel\u00a0: https://leankar.dev.\u00a0» Un QR code mène à la page de l’application.',
     ],
   },
   requirements: {
@@ -281,7 +280,7 @@ export const fr: Dictionary = {
           repeat: {
             question: 'Les mots se répètent-ils\u00a0?',
             answer:
-              'Oui. Chaque catégorie compte 50 mots par langue, ils reviennent donc. Ce qui change, c’est la grille, générée sur le moment à chaque partie.',
+              'Oui. Chaque catégorie compte 100 mots par langue, ils reviennent donc. Ce qui change, c’est la grille, générée sur le moment à chaque partie.',
           },
           levels: {
             question: 'Quelle est la différence entre les niveaux\u00a0?',
@@ -296,7 +295,7 @@ export const fr: Dictionary = {
           resume: {
             question: 'Puis-je m’arrêter et continuer plus tard\u00a0?',
             answer:
-              'Oui. La partie est enregistrée quand vous quittez, et vous continuez depuis l’écran d’accueil. Il n’y a qu’une partie à la fois.',
+              'Oui. La partie est enregistrée à chaque mot trouvé et quand vous quittez, et vous continuez depuis l’écran d’accueil. Il n’y a qu’une partie à la fois.',
           },
         },
       },
@@ -331,7 +330,7 @@ export const fr: Dictionary = {
           change: {
             question: 'Comment changer la langue\u00a0?',
             answer:
-              'L’application s’ouvre en portugais. Touchez le menu ☰, ouvrez Configurações et choisissez la langue sous Idioma. La question sur les publicités peut aussi apparaître en portugais\u00a0: «\u00a0Permitir\u00a0» accepte et «\u00a0Recusar\u00a0» refuse.',
+              'À la première ouverture, l’application utilise la langue du téléphone si c’est l’une des cinq\u00a0; sinon, elle s’ouvre en anglais. Pour la changer, touchez le menu ☰, ouvrez Paramètres et choisissez la langue.',
           },
         },
       },
@@ -346,12 +345,12 @@ export const fr: Dictionary = {
           decline: {
             question: 'Et si je refuse les publicités\u00a0?',
             answer:
-              'Le jeu fonctionne de la même façon, et il n’y a pas de publicité. Pour changer d’avis plus tard, il faut aujourd’hui effacer les données de l’application, ce qui supprime la progression.',
+              'Le jeu fonctionne de la même façon, et il n’y a pas de publicité. Vous pouvez changer d’avis plus tard, dans Paramètres > Publicités.',
           },
           change: {
             question: 'Comment changer mon choix sur les publicités\u00a0?',
             answer:
-              'Cette option n’existe pas encore dans l’application. Il faut effacer ses données dans les paramètres d’Android, ce qui supprime aussi la progression. À l’ouverture suivante, l’application repose la question.',
+              'Dans le menu ☰, ouvrez Paramètres > Publicités et activez ou désactivez «\u00a0Autoriser les publicités\u00a0». Si vous la désactivez, les publicités disparaissent aussitôt et la progression est conservée. Si l’option n’apparaît pas, mettez l’application à jour.',
           },
           offline: {
             question: 'Fonctionne-t-elle sans internet\u00a0?',

@@ -61,7 +61,6 @@ export const ptBr = {
     title: 'Caça-palavras com um tabuleiro novo a cada partida',
     lead: 'Escolha entre dez categorias e três níveis. Se travar, peça uma dica.',
     tryDemo: 'Jogar aqui mesmo',
-    languageNotice: 'O app abre em português. Para mudar: menu ☰ > Configurações > Idioma.',
   },
   categories: {
     animals: 'Animais',
@@ -125,7 +124,7 @@ export const ptBr = {
   categoryList: {
     title: 'Dez categorias para escolher',
     intro:
-      'Cada uma tem 50 palavras por idioma. Elas podem voltar em outra partida, sempre em um tabuleiro novo.',
+      'Cada uma tem 100 palavras por idioma. Elas podem voltar em outra partida, sempre em um tabuleiro novo.',
   },
   progress: {
     title: 'Cada vitória conta',
@@ -149,7 +148,7 @@ export const ptBr = {
     screens: {
       home: {
         caption: 'Tela inicial, com o seu progresso',
-        alt: 'Tela inicial com o botão Play, três jogos, melhor tempo de 34 segundos e 17 palavras',
+        alt: 'Tela inicial com o botão Play, sete jogos, melhor tempo de 40 segundos e 43 palavras',
       },
       newGame: {
         caption: 'Escolha do nível e da categoria',
@@ -162,15 +161,15 @@ export const ptBr = {
       },
       mediumGame: {
         caption: 'Partida no nível Médio',
-        alt: 'Partida no nível Médio, categoria Esportes, com quatro das nove palavras encontradas',
+        alt: 'Partida no nível Médio, categoria Natureza, com cinco das nove palavras encontradas',
       },
       easyGame: {
         caption: 'Partida no nível Fácil',
-        alt: 'Partida no nível Fácil, categoria Objetos, com cinco das seis palavras encontradas',
+        alt: 'Partida no nível Fácil, categoria Objetos, com quatro das cinco palavras encontradas',
       },
       victory: {
         caption: 'Resultado de uma vitória',
-        alt: 'Aviso de vitória com 1759 pontos, 90 XP e 90 moedas',
+        alt: 'Aviso de vitória com 1690 pontos, 90 XP, 40 moedas e subida de nível',
       },
       statistics: {
         caption: 'Estatísticas por categoria e por nível',
@@ -178,7 +177,7 @@ export const ptBr = {
       },
       lightTheme: {
         caption: 'O mesmo jogo no tema claro',
-        alt: 'Partida no tema claro, nível Médio, com oito das nove palavras encontradas',
+        alt: 'Partida no tema claro, nível Médio, com seis das nove palavras encontradas',
       },
       lightStatistics: {
         caption: 'Resumo das estatísticas, no tema claro',
@@ -188,23 +187,24 @@ export const ptBr = {
   },
   video: {
     title: 'O jogo em movimento',
-    name: 'Vídeo de apresentação do Word Evolution, de 1 minuto e 10 segundos',
+    name: 'Vídeo de apresentação do Word Evolution, de 57 segundos',
     download: 'Baixar o vídeo',
+    youtube: 'Ver no YouTube',
     transcript: 'Transcrição do vídeo',
     note: 'O vídeo tem música e efeitos, sem narração. Estes são os textos e as cenas:',
     lines: [
-      '0:00 · “Você já jogou o mesmo caça-palavras duas vezes? Aqui, cada partida é um tabuleiro novo.” Três tabuleiros diferentes se alternam.',
-      '0:04 · “Um tabuleiro novo a cada partida. Tabuleiros gerados na hora.” Aparecem a logo e a tela inicial.',
-      '0:10 · “3 níveis de dificuldade: Fácil 10×10, Médio 12×12, Difícil 15×15. 10 categorias para você escolher.”',
-      '0:18 · “Cada partida, um tabuleiro novo. Gerado na hora, do zero.” Começa uma partida no Médio.',
-      '0:21 · “Arraste e encontre. Deslize o dedo sobre as letras.”',
-      '0:26 · “Travou? Use uma dica. Cada dica custa 30 moedas.”',
-      '0:31 · “Palavra por palavra, até a vitória.”',
-      '0:38 · “Até 15×15. Para verdadeiros mestres. 11–15 palavras por tabuleiro.” Uma partida no Difícil, acelerada.',
-      '0:46 · “Vitória! +170 XP, +65 moedas. Jogue, evolua e ganhe moedas.”',
-      '0:50 · “Acompanhe sua evolução. Nível e moedas, estatísticas por categoria, melhor tempo e sequência de vitórias.”',
-      '0:56 · “5 idiomas. Escolha o seu.” O idioma do app muda na tela de configurações.',
-      '1:00 · “Baixe grátis na Google Play. Site oficial: leankar.dev.” Um QR code leva à página do app.',
+      '0:00 · “Você acha em 3 segundos? CANARIO.” Uma contagem de 3 a 1 corre ao lado de um tabuleiro. “Achou!” A palavra estava na diagonal.',
+      '0:05 · “Word Evolution. O caça-palavras para Android.” A imagem se afasta e mostra o mesmo tabuleiro dentro do app.',
+      '0:08 · “Um tabuleiro novo a cada partida.” Sete partidas diferentes passam em sequência.',
+      '0:12 · “Na horizontal. Na vertical. Na diagonal. Até de trás pra frente.” Uma palavra é encontrada em cada direção.',
+      '0:18 · “10×10, Fácil. 12×12, Médio. 15×15, Difícil. 8 direções. Até 15 palavras.” Uma partida no Difícil, acelerada.',
+      '0:24 · “Travou? Peça uma dica. Ela mostra onde a palavra começa.” O toque na lâmpada custa 30 moedas e destaca uma letra.',
+      '0:28 · “+170 XP, +65 moedas. Subiu de nível!” A tela de vitória aparece com confete.',
+      '0:32 · “10 categorias. 100 palavras em cada uma.” Aparecem os ícones das categorias e a tela Novo Jogo.',
+      '0:36 · “5 idiomas. Nos menus e nas palavras.” O jogo aparece em inglês, espanhol, francês, italiano e português.',
+      '0:41 · “Claro. Escuro.” A mesma partida nos dois temas.',
+      '0:44 · “Sem cadastro. Funciona sem internet. Agora é a sua vez.”',
+      '0:48 · “Baixe grátis. Disponível no Google Play. Site oficial: https://leankar.dev.” Um QR code leva à página do app.',
     ],
   },
   requirements: {
@@ -269,7 +269,7 @@ export const ptBr = {
           repeat: {
             question: 'As palavras se repetem?',
             answer:
-              'Sim. Cada categoria tem 50 palavras por idioma, então elas voltam. O que muda é o tabuleiro, gerado na hora a cada partida.',
+              'Sim. Cada categoria tem 100 palavras por idioma, então elas voltam. O que muda é o tabuleiro, gerado na hora a cada partida.',
           },
           levels: {
             question: 'Qual a diferença entre os níveis?',
@@ -284,7 +284,7 @@ export const ptBr = {
           resume: {
             question: 'Posso parar e continuar depois?',
             answer:
-              'Sim. A partida fica salva ao sair, e você continua pela tela inicial. Só há uma partida por vez.',
+              'Sim. A partida é salva a cada palavra encontrada e ao sair, e você continua pela tela inicial. Só há uma partida por vez.',
           },
         },
       },
@@ -319,7 +319,7 @@ export const ptBr = {
           change: {
             question: 'Como mudo o idioma?',
             answer:
-              'O app abre em português. Toque no menu ☰, entre em Configurações e escolha o idioma.',
+              'Na primeira abertura, o app usa o idioma do celular, se for um dos cinco; se não for, abre em inglês. Para mudar, toque no menu ☰, entre em Configurações e escolha o idioma.',
           },
         },
       },
@@ -334,12 +334,12 @@ export const ptBr = {
           decline: {
             question: 'E se eu recusar os anúncios?',
             answer:
-              'O jogo funciona do mesmo jeito, e não há anúncios. Para mudar a escolha depois, hoje é preciso limpar os dados do app, o que apaga o progresso.',
+              'O jogo funciona do mesmo jeito, e não há anúncios. Você pode mudar a escolha depois, em Configurações > Anúncios.',
           },
           change: {
             question: 'Como mudo minha escolha sobre anúncios?',
             answer:
-              'Ainda não há essa opção dentro do app. É preciso limpar os dados dele nas configurações do Android, o que também apaga o progresso. Na abertura seguinte, o app pergunta de novo.',
+              'No menu ☰, entre em Configurações > Anúncios e ligue ou desligue “Permitir anúncios”. Ao desligar, os anúncios somem na hora e o progresso é mantido. Se a opção não aparecer, atualize o app.',
           },
           offline: {
             question: 'Funciona sem internet?',
